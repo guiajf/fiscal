@@ -23,6 +23,7 @@ from siconfipy import get_fiscal, get_budget, br_cods, get_annual_acc
 ```python
 rgf = get_fiscal(year=[2019,2020,2021,2022,2023,2024,2025], period=[1,2,3], cod=3169307, power= "E")
 rgf = rgf[~rgf['conta'].str.contains('TOTAL|SALDO', regex=True, na=False)]
+rgf.to_csv('rgf.csv', sep=';', index=False, encoding='utf-8-sig')
 rgf
 ```
 
@@ -256,15 +257,9 @@ rgf
 </div>
 
 
-
-
-```python
-rgf.to_csv('rgf.csv', sep=';', index=False, encoding='utf-8-sig')
-```
-
-
 ```python
 rreo = get_budget(year=[2019,2020,2021,2022,2023,2024,2025], period=[1,2,3,4,5,6], cod=3169307)
+rreo.to_csv('rreo.csv', sep=';', index=False, encoding='utf-8-sig')
 rreo
 ```
 
@@ -498,15 +493,9 @@ rreo
 </div>
 
 
-
-
-```python
-rreo.to_csv('rreo.csv', sep=';', index=False, encoding='utf-8-sig')
-```
-
-
 ```python
 dca = get_annual_acc(year=[2019,2020,2021,2022,2023,2024,2025], cod=3169307)
+dca.to_csv('dca.csv', sep=';', index=False, encoding='utf-8-sig')
 dca
 ```
 
@@ -690,18 +679,6 @@ dca
 </table>
 <p>10928 rows × 11 columns</p>
 </div>
-
-
-
-
-```python
-
-```
-
-
-```python
-dca.to_csv('dca.csv', sep=';', index=False, encoding='utf-8-sig')
-```
 
 ### Primeiro, estruturamos a análise
 
@@ -2239,13 +2216,14 @@ plt.show()
 **Fontes:**
 
 https://siconfi.tesouro.gov.br/siconfi/pages/public/conteudo/conteudo.jsf?id=55303
+
 https://www.tesourotransparente.gov.br/temas/contabilidade-e-custos/relatorios-contabeis-e-fiscais-de-estados-df-e-municipios
-https://github.com/tchiluanda/rsiconfi
-https://gist.github.com/fernandobarbalho/61778bc58ad44735f116de94973c165b
+
+https://github.com/aspeddro/siconfipy
+
 https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/Cartilha_do_Finbra_2023.pdf
+
 https://www.tesourotransparente.gov.br/publicacoes/manual-de-analise-fiscal-de-estados-e-municipios/2026/114?ano_selecionado=2026
 
 
-```python
 
-```
