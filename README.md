@@ -861,8 +861,7 @@ display(widgets.VBox([
 ```
 
 
-    VBox(children=(HTML(value='<h3>Análise do Balanço Patrimonial</h3>'), HBox(children=(VBox(children=(Combobox(v…
-
+  [](balanco.png)
 
 ### Evolução de Receitas e Despesas
 
