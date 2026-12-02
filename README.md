@@ -1,7 +1,5 @@
 ## Análise da situação fiscal de entes públicos
 
-
-
 Utilizamos a biblioteca [*siconfipy*](https://github.com/aspeddro/siconfipy/), desenvolvida por [Pedro Castro](https://github.com/aspeddro), para extrair dados brutos oriundos do *Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro* – **Siconfi**.
 
 ### Documentos fiscais disponíveis no Siconfi
@@ -19,7 +17,6 @@ Um conjunto de tabelas de dados patrimoniais e orçamentários que deve ser pree
 ```python
 import siconfipy
 from siconfipy import get_fiscal, get_budget, br_cods, get_annual_acc
-from matplotlib.lines import Line2D
 ```
 
 
@@ -33,6 +30,19 @@ rgf
 
 
 <div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -71,7 +81,7 @@ rgf
       <td>&lt;MR-11&gt;</td>
       <td>DespesaComPessoalBruta</td>
       <td>DESPESA BRUTA COM PESSOAL (I)</td>
-      <td>6452576.94</td>
+      <td>6,452,576.94</td>
     </tr>
     <tr>
       <th>1</th>
@@ -89,7 +99,7 @@ rgf
       <td>&lt;MR-10&gt;</td>
       <td>DespesaComPessoalBruta</td>
       <td>DESPESA BRUTA COM PESSOAL (I)</td>
-      <td>6637470.25</td>
+      <td>6,637,470.25</td>
     </tr>
     <tr>
       <th>2</th>
@@ -107,7 +117,7 @@ rgf
       <td>&lt;MR-9&gt;</td>
       <td>DespesaComPessoalBruta</td>
       <td>DESPESA BRUTA COM PESSOAL (I)</td>
-      <td>6602453.67</td>
+      <td>6,602,453.67</td>
     </tr>
     <tr>
       <th>3</th>
@@ -125,7 +135,7 @@ rgf
       <td>&lt;MR-8&gt;</td>
       <td>DespesaComPessoalBruta</td>
       <td>DESPESA BRUTA COM PESSOAL (I)</td>
-      <td>6214865.73</td>
+      <td>6,214,865.73</td>
     </tr>
     <tr>
       <th>4</th>
@@ -143,7 +153,7 @@ rgf
       <td>&lt;MR-7&gt;</td>
       <td>DespesaComPessoalBruta</td>
       <td>DESPESA BRUTA COM PESSOAL (I)</td>
-      <td>6263311.15</td>
+      <td>6,263,311.15</td>
     </tr>
     <tr>
       <th>...</th>
@@ -197,7 +207,7 @@ rgf
       <td>VALOR ATÉ O QUADRIMESTRE DE REFERÊNCIA</td>
       <td>LimiteDefinidoPeloSenadoFederalParaOperacoesDe...</td>
       <td>Limite Definido pelo Senado Federal para Opera...</td>
-      <td>25422898.59</td>
+      <td>25,422,898.59</td>
     </tr>
     <tr>
       <th>479</th>
@@ -233,7 +243,7 @@ rgf
       <td>RESTOS A PAGAR EMPENHADOS E NÃO LIQUIDADOS DO ...</td>
       <td>ValorTotalRestosAPagarDemonstrativoSimplificado</td>
       <td>Valor Total</td>
-      <td>8261758.77</td>
+      <td>8,261,758.77</td>
     </tr>
     <tr>
       <th>481</th>
@@ -251,7 +261,7 @@ rgf
       <td>DISPONIBILIDADE DE CAIXA LÍQUIDA (APÓS A INSCR...</td>
       <td>ValorTotalRestosAPagarDemonstrativoSimplificado</td>
       <td>Valor Total</td>
-      <td>40383276.05</td>
+      <td>40,383,276.05</td>
     </tr>
   </tbody>
 </table>
@@ -275,6 +285,19 @@ rreo
 
 
 <div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -313,7 +336,7 @@ rreo
       <td>PREVISÃO INICIAL</td>
       <td>ReceitasExcetoIntraOrcamentarias</td>
       <td>RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)</td>
-      <td>2.230030e+08</td>
+      <td>223,003,000.00</td>
     </tr>
     <tr>
       <th>1</th>
@@ -331,7 +354,7 @@ rreo
       <td>PREVISÃO ATUALIZADA (a)</td>
       <td>ReceitasExcetoIntraOrcamentarias</td>
       <td>RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)</td>
-      <td>2.230030e+08</td>
+      <td>223,003,000.00</td>
     </tr>
     <tr>
       <th>2</th>
@@ -349,7 +372,7 @@ rreo
       <td>No Bimestre (b)</td>
       <td>ReceitasExcetoIntraOrcamentarias</td>
       <td>RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)</td>
-      <td>2.334477e+07</td>
+      <td>23,344,772.35</td>
     </tr>
     <tr>
       <th>3</th>
@@ -367,7 +390,7 @@ rreo
       <td>% (b/a)</td>
       <td>ReceitasExcetoIntraOrcamentarias</td>
       <td>RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)</td>
-      <td>1.047000e+01</td>
+      <td>10.47</td>
     </tr>
     <tr>
       <th>4</th>
@@ -385,7 +408,7 @@ rreo
       <td>Até o Bimestre (c)</td>
       <td>ReceitasExcetoIntraOrcamentarias</td>
       <td>RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)</td>
-      <td>2.334477e+07</td>
+      <td>23,344,772.35</td>
     </tr>
     <tr>
       <th>...</th>
@@ -421,7 +444,7 @@ rreo
       <td>Valor Apurado no Exercício</td>
       <td>ReceitaDeCapitalResultanteDaAlienacaoDeAtivosD...</td>
       <td>Receitas da Alienação de Ativos</td>
-      <td>5.354000e+01</td>
+      <td>53.54</td>
     </tr>
     <tr>
       <th>2808</th>
@@ -439,7 +462,7 @@ rreo
       <td>Saldo a Realizar</td>
       <td>ReceitaDeCapitalResultanteDaAlienacaoDeAtivosD...</td>
       <td>Receitas da Alienação de Ativos</td>
-      <td>-5.354000e+01</td>
+      <td>-53.54</td>
     </tr>
     <tr>
       <th>2809</th>
@@ -457,7 +480,7 @@ rreo
       <td>Valor Apurado Até o Bimestre</td>
       <td>AplicacaoTotalDasDespesasComAcoesEServicosPubl...</td>
       <td>Despesas com Ações e Serviços Públicos de Saúd...</td>
-      <td>4.980483e+07</td>
+      <td>49,804,826.86</td>
     </tr>
     <tr>
       <th>2810</th>
@@ -475,7 +498,7 @@ rreo
       <td>% Mínimo a Aplicar no Exercício</td>
       <td>AplicacaoTotalDasDespesasComAcoesEServicosPubl...</td>
       <td>Despesas com Ações e Serviços Públicos de Saúd...</td>
-      <td>1.500000e+01</td>
+      <td>15.00</td>
     </tr>
     <tr>
       <th>2811</th>
@@ -493,7 +516,7 @@ rreo
       <td>% Aplicado Até o Bimestre</td>
       <td>AplicacaoTotalDasDespesasComAcoesEServicosPubl...</td>
       <td>Despesas com Ações e Serviços Públicos de Saúd...</td>
-      <td>2.234000e+01</td>
+      <td>22.34</td>
     </tr>
   </tbody>
 </table>
@@ -517,6 +540,19 @@ dca
 
 
 <div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -546,7 +582,7 @@ dca
       <td>31/12/2019</td>
       <td>P1.0.0.0.0.00.00</td>
       <td>1.0.0.0.0.00.00 - Ativo</td>
-      <td>2.033121e+08</td>
+      <td>203,312,117.89</td>
       <td>78913</td>
     </tr>
     <tr>
@@ -560,7 +596,7 @@ dca
       <td>31/12/2019</td>
       <td>P1.1.0.0.0.00.00</td>
       <td>1.1.0.0.0.00.00 - Ativo Circulante</td>
-      <td>1.342984e+08</td>
+      <td>134,298,430.55</td>
       <td>78913</td>
     </tr>
     <tr>
@@ -574,7 +610,7 @@ dca
       <td>31/12/2019</td>
       <td>P1.1.1.0.0.00.00</td>
       <td>1.1.1.0.0.00.00 - Caixa e Equivalentes de Caixa</td>
-      <td>9.677066e+06</td>
+      <td>9,677,065.89</td>
       <td>78913</td>
     </tr>
     <tr>
@@ -588,7 +624,7 @@ dca
       <td>31/12/2019</td>
       <td>P1.1.1.1.0.00.00</td>
       <td>1.1.1.1.0.00.00 - Caixa e Equivalentes de Caix...</td>
-      <td>9.677066e+06</td>
+      <td>9,677,065.89</td>
       <td>78913</td>
     </tr>
     <tr>
@@ -602,7 +638,7 @@ dca
       <td>31/12/2019</td>
       <td>P1.1.1.1.1.00.00</td>
       <td>1.1.1.1.1.00.00 - Caixa e Equivalentes de Caix...</td>
-      <td>9.677066e+06</td>
+      <td>9,677,065.89</td>
       <td>78913</td>
     </tr>
     <tr>
@@ -630,7 +666,7 @@ dca
       <td>31/12/2025</td>
       <td>P4.9.9.6.0.00.00</td>
       <td>4.9.9.6.0.00.00 - Indenizações, Restituições e...</td>
-      <td>1.978996e+06</td>
+      <td>1,978,995.74</td>
       <td>75313</td>
     </tr>
     <tr>
@@ -644,7 +680,7 @@ dca
       <td>31/12/2025</td>
       <td>P4.9.9.6.1.00.00</td>
       <td>4.9.9.6.1.00.00 - Indenizações, Restituições e...</td>
-      <td>1.978996e+06</td>
+      <td>1,978,995.74</td>
       <td>75313</td>
     </tr>
     <tr>
@@ -658,7 +694,7 @@ dca
       <td>31/12/2025</td>
       <td>P4.9.9.9.0.00.00</td>
       <td>4.9.9.9.0.00.00 - Variações Patrimoniais Aumen...</td>
-      <td>3.854012e+06</td>
+      <td>3,854,012.04</td>
       <td>75313</td>
     </tr>
     <tr>
@@ -672,7 +708,7 @@ dca
       <td>31/12/2025</td>
       <td>P4.9.9.9.1.00.00</td>
       <td>4.9.9.9.1.00.00 - Variações Patrimoniais Aumen...</td>
-      <td>3.854012e+06</td>
+      <td>3,854,012.04</td>
       <td>75313</td>
     </tr>
     <tr>
@@ -686,7 +722,7 @@ dca
       <td>31/12/2025</td>
       <td>ResultadoPatrimonialDoPeriodo</td>
       <td>Resultado Patrimonial do Período</td>
-      <td>1.199437e+08</td>
+      <td>119,943,739.10</td>
       <td>75313</td>
     </tr>
   </tbody>
@@ -698,40 +734,50 @@ dca
 
 
 ```python
+
+```
+
+
+```python
 dca.to_csv('dca.csv', sep=';', index=False, encoding='utf-8-sig')
 ```
 
 ### Primeiro, estruturamos a análise
+
+Analisamos o município de Três Corações/MG, com base no Manual de Análise Fiscal 2026.
+
+O Manual (seção 2.1) exige que os dados sejam apurados conforme MCASP/MDF; a integridade numérica é pré-requisito.
 
 
 ```python
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
 import seaborn as sns
 from matplotlib.ticker import FuncFormatter
 import ipywidgets as widgets
 from IPython.display import display
+import re
 
-# Configurações de estilo - CORREÇÃO AQUI
-#sns.set_theme(style="whitegrid")  # Alternativa moderna
-# plt.style.use('seaborn-v0_8')  # Alternativa se preferir
+# Configuração de estilo consistente (não redefinir depois)
+sns.set_theme(style="whitegrid", palette="husl")
+plt.rcParams['figure.figsize'] = (12, 7)
 
 def millions(x, pos):
-    """Formatador para valores em milhões"""
     return 'R$%1.0fM' % (x * 1e-6)
 
 formatter = FuncFormatter(millions)
-
-sns.set_palette("husl")
 pd.options.display.float_format = '{:,.2f}'.format
-plt.rcParams['figure.figsize'] = (12, 6)
 
-# Carregar os dados (substitua pelos seus arquivos reais)
+# Carregar dados e garantir tipos numéricos (o CSV pode trazer strings)
 rgf = pd.read_csv('rgf.csv', sep=';')
-#rgf = rgf[~rgf['conta'].str.contains('TOTAL|SALDO', regex=True, na=False)]
 rreo = pd.read_csv('rreo.csv', sep=';')
 dca = pd.read_csv('dca.csv', sep=';')
+
+for df in (rgf, rreo, dca):
+    df['valor'] = pd.to_numeric(df['valor'], errors='coerce')
+    df['exercicio'] = pd.to_numeric(df['exercicio'], errors='coerce').astype('Int64')
 ```
 
 ## Análise Temporal
@@ -741,14 +787,14 @@ dca = pd.read_csv('dca.csv', sep=';')
 
 ```python
 # Configurações iniciais
-#plt.style.use('seaborn-v0_8')
-#plt.rcParams['figure.figsize'] = (12, 7)
+plt.style.use('seaborn-v0_8')
+plt.rcParams['figure.figsize'] = (12, 7)
 
-# 1. Filtrar e preparar os dados
+# Filtrar e preparar os dados
 balanco = dca[dca['conta'].str.contains('Ativo|Passivo|Patrimônio', case=False, regex=True)]
 balanco_pivot = balanco.pivot_table(index='exercicio', columns='conta', values='valor', aggfunc='sum')
 
-# 2. Definir contas padrão para seleção automática
+# Definir contas padrão para seleção automática
 contas_padrao = [
     '1.0.0.0.0.00.00 - Ativo',
     '1.1.0.0.0.00.00 - Ativo Circulante',
@@ -762,7 +808,7 @@ contas_padrao = [
 # Filtrar apenas contas existentes nos dados
 contas_selecao_padrao = [c for c in contas_padrao if c in balanco_pivot.columns]
 
-# 2. Criar widgets interativos
+# Criar widgets interativos
 contas_disponiveis = balanco_pivot.columns.tolist()
 
 # Widget de pesquisa
@@ -801,7 +847,7 @@ tipo_visualizacao = widgets.RadioButtons(
     disabled=False
 )
 
-# 3. Função para atualizar o gráfico
+# Função para atualizar o gráfico
 def update_plot(contas, visualizacao):
     plt.figure(figsize=(14, 8))
     
@@ -832,13 +878,13 @@ def update_plot(contas, visualizacao):
     plt.tight_layout()
     plt.show()
 
-# 4. Criar saída interativa
+# Criar saída interativa
 out = widgets.interactive_output(update_plot, {
     'contas': contas_selecionadas,
     'visualizacao': tipo_visualizacao
 })
 
-# 5. Organizar e exibir a interface
+# Organizar e exibir a interface
 display(widgets.VBox([
     widgets.HTML("<h3>Análise do Balanço Patrimonial</h3>"),
     widgets.HBox([
@@ -859,38 +905,74 @@ display(widgets.VBox([
 
 ### Evolução de Receitas e Despesas
 
+O Manual (seção 2.2.2 e 2.2.3) define que receitas e despesas orçamentárias seguem MCASP/MDF; a despesa orçamentária é a empenhada, não a paga.
+
 
 ```python
-# Extrair receitas e despesas totais do RREO
-receitas = rreo[(rreo['anexo'].str.contains('Anexo 01')) & 
-                 (rreo['coluna'].str.contains('Até o Bimestre')) &
-                 (rreo['periodo'] == 6) &
-                 ((rreo['conta'].str.contains(r'RECEITAS \(EXCETO INTRA-ORÇAMENTÁRIAS\)', case=True)))]
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
 
-despesas = rreo[(rreo['anexo'].str.contains('Anexo 01')) & 
-                 (rreo['coluna'].str.contains('DESPESAS PAGAS ATÉ O BIMESTRE')) &
-                 (rreo['periodo'] == 6) &
-                 ((rreo['conta'].str.contains(r'DESPESAS \(EXCETO INTRA-ORÇAMENTÁRIAS\)', case=True)))]
-    
+# Receitas ---
+receitas = rreo[
+    (rreo['anexo'] == 'RREO-Anexo 01') &
+    (rreo['coluna'].str.contains(r'Até o Bimestre', case=False, na=False)) &
+    (rreo['conta'].str.fullmatch(
+        r'RECEITAS \(EXCETO INTRA-ORÇAMENTÁRIAS\)\s*\(I\)',
+        case=False, na=False)) &
+    (rreo['periodo'] == 6)
+].copy()
 
-# Agregar por ano
-rec_agg = receitas.groupby('exercicio')['valor'].sum()
-desp_agg = despesas.groupby('exercicio')['valor'].sum()
+# Despesas (rótulo real: VIII) ---
+despesas = rreo[
+    (rreo['anexo'] == 'RREO-Anexo 01') &
+    (rreo['coluna'].str.contains(
+        r'DESPESAS EMPENHADAS ATÉ O BIMESTRE', case=False, na=False)) &
+    (rreo['conta'].str.fullmatch(
+        r'DESPESAS \(EXCETO INTRA-ORÇAMENTÁRIAS\)\s*\(VIII\)',
+        case=False, na=False)) &
+    (rreo['periodo'] == 6)
+].copy()
 
-# Gráfico comparativo
+# Fallback: se o rótulo variar, tentar VIII ou II ---
+if despesas.empty:
+    print("ATENÇÃO: '(VIII)' não encontrado. Tentando '(II)'...")
+    despesas = rreo[
+        (rreo['anexo'] == 'RREO-Anexo 01') &
+        (rreo['coluna'].str.contains(
+            r'DESPESAS EMPENHADAS ATÉ O BIMESTRE', case=False, na=False)) &
+        (rreo['conta'].str.fullmatch(
+            r'DESPESAS \(EXCETO INTRA-ORÇAMENTÁRIAS\)\s*\(II\)',
+            case=False, na=False)) &
+        (rreo['periodo'] == 6)
+    ].copy()
+
+# Agregação alinhada ---
+rec_agg = receitas.groupby('exercicio')['valor'].max()
+desp_agg = despesas.groupby('exercicio')['valor'].max()
+
+anos = sorted(set(rec_agg.index) | set(desp_agg.index))
+rec_agg = rec_agg.reindex(anos, fill_value=0)
+desp_agg = desp_agg.reindex(anos, fill_value=0)
+
+# Gráfico ---
+x = np.arange(len(anos))
+
 plt.figure(figsize=(12, 6))
-plt.plot(rec_agg.index, rec_agg, label='Receitas Totais', marker='o')
-plt.plot(desp_agg.index, desp_agg, label='Despesas Totais', marker='o')
-plt.fill_between(rec_agg.index, rec_agg, desp_agg, where=(rec_agg > desp_agg), 
+plt.plot(x, rec_agg/1e6, label='Receitas (arrecadadas)', marker='o', linewidth=2.5)
+plt.plot(x, desp_agg/1e6, label='Despesas (empenhadas)', marker='o', linewidth=2.5)
+
+plt.fill_between(x, rec_agg/1e6, desp_agg/1e6,
+                 where=(rec_agg.values > desp_agg.values),
                  interpolate=True, alpha=0.25, label='Superávit')
-plt.fill_between(rec_agg.index, rec_agg, desp_agg, where=(rec_agg <= desp_agg), 
+plt.fill_between(x, rec_agg/1e6, desp_agg/1e6,
+                 where=(rec_agg.values <= desp_agg.values),
                  interpolate=True, alpha=0.25, color='red', label='Déficit')
 
-
-plt.title('Evolução de Receitas vs Despesas (2019-2024)')
+plt.xticks(x, [str(a) for a in anos])
+plt.title('Evolução de Receitas vs Despesas (RREO Anexo 01)')
 plt.ylabel('Valor (R$ milhões)')
 plt.xlabel('Ano')
-plt.gca().yaxis.set_major_formatter(formatter)
 plt.legend()
 plt.grid(True)
 plt.tight_layout()
@@ -899,58 +981,127 @@ plt.show()
 
 
     
-![png](output_17_0.png)
+![png](output_18_0.png)
     
-
-
-
-```python
-desp_agg
-```
-
-
-
-
-    exercicio
-    2019   183,946,248.45
-    2020   205,106,507.16
-    2021   223,460,864.25
-    2022   258,613,886.61
-    2023   299,159,606.50
-    2024   320,628,805.07
-    2025   342,340,887.83
-    Name: valor, dtype: float64
-
 
 
 ### Trajetória da Dívida Pública
 
 
 ```python
-# Extrair dívida do RGF (Anexo 06)
-# Extrair dívida do RGF (Anexo 02)
-divida = rgf[(rgf['anexo'].str.contains('Anexo 02')) & 
-             (rgf['coluna'].str.contains('Até o 3º')) &
-             ((rgf['conta'].str.contains('De Contribuições Previdenciárias', case=True)) |
-              (rgf['conta'].str.contains('De Demais Contribuições', case=True)) |
-              (rgf['conta'].str.contains('Empréstimos', case=True)))]
 
-divida_agg = divida.pivot_table(index='exercicio', columns='conta', values='valor', aggfunc='sum')
 
-plt.figure(figsize=(12, 6))
-divida_agg.plot(kind='bar', stacked=True, ax=plt.gca())
-plt.title('Trejetória da Dívida Pública (2019-2024)')
-plt.ylabel('Valor (R$)')
-plt.xlabel('Ano')
-plt.gca().yaxis.set_major_formatter(formatter)
-plt.xticks(rotation=45)
+# Base do Anexo 02 
+base02 = rgf[
+    rgf['anexo'].astype(str).str.contains('Anexo 02', case=False, na=False)
+].copy()
+
+# Função de extração (mesma da célula de Indicadores)
+def extrair_saldo_anexo02(regex_conta):
+    """Extrai o saldo do exercício corrente de uma conta do RGF Anexo 02.
+    Tenta: (a) 'Saldo do exercício corrente'; (b) 'Até o 3º Quadrimestre'; (c) qualquer."""
+    for regex_col in [
+        r'Saldo do exerc[ií]cio corrente|SALDO DO EXERC[IÍ]CIO CORRENTE',
+        r'Até o 3º Quadrimestre',
+        r'.*',
+    ]:
+        sel = base02[
+            (base02['periodo'] == 3) &
+            (base02['coluna'].astype(str).str.contains(regex_col, case=False, na=False)) &
+            (base02['conta'].astype(str).str.contains(regex_conta, case=False, na=False))
+        ]
+        if not sel.empty:
+            return sel.groupby('exercicio')['valor'].max()
+    # Fallback final: sem filtro de período
+    sel = base02[
+        (base02['conta'].astype(str).str.contains(regex_conta, case=False, na=False))
+    ]
+    if sel.empty:
+        print(f"  ATENÇÃO: nenhuma linha para '{regex_conta}'.")
+        return pd.Series(dtype=float)
+    return sel.groupby('exercicio')['valor'].max()
+
+# Extrair DC bruta e DCL (rótulos reais)
+dc_bruta = extrair_saldo_anexo02(r'DÍVIDA CONSOLIDADA\s*-\s*DC\s*\(I\)')
+dcl      = extrair_saldo_anexo02(r'DÍVIDA CONSOLIDADA LÍQUIDA\s*\(DCL\)')
+
+# Fallback explícito para DC, caso o regex principal falhe
+if dc_bruta.empty:
+    print("Fallback: tentando 'DÍVIDA CONSOLIDADA' sem 'LÍQUIDA'...")
+    dc_bruta = extrair_saldo_anexo02(r'DÍVIDA CONSOLIDADA(?!\s*LÍQUIDA)')
+
+print("\nDC bruta extraída (R$):")
+print(dc_bruta)
+print("\nDCL extraída (R$):")
+print(dcl)
+
+# Alinhar anos
+anos = sorted(set(dc_bruta.index) | set(dcl.index))
+dc_bruta = dc_bruta.reindex(anos, fill_value=0)
+dcl      = dcl.reindex(anos, fill_value=0)
+
+# Gráfico
+fig, ax = plt.subplots(figsize=(12, 6))
+
+# Linha DC bruta (azul)
+if not dc_bruta.empty and dc_bruta.sum() > 0:
+    ax.plot(dc_bruta.index.astype(str), dc_bruta/1e6,
+            marker='o', label='Dívida Consolidada Bruta (DC)',
+            linewidth=2.5, color='#0072B2')
+    # Rótulos de valor
+    for x, y in zip(dc_bruta.index.astype(str), dc_bruta.values/1e6):
+        ax.annotate(f'{y:.1f}M', (x, y), textcoords='offset points',
+                    xytext=(0, 8), ha='center', fontsize=8, color='#0072B2')
+else:
+    ax.text(0.5, 0.5, 'DC bruta não disponível no Siconfi',
+            transform=ax.transAxes, ha='center', va='center',
+            fontsize=11, color='gray', style='italic')
+
+# Linha DCL (laranja)
+if not dcl.empty and dcl.sum() > 0:
+    ax.plot(dcl.index.astype(str), dcl/1e6,
+            marker='s', label='Dívida Consolidada Líquida (DCL)',
+            linewidth=2.5, color='#D55E00')
+    for x, y in zip(dcl.index.astype(str), dcl.values/1e6):
+        ax.annotate(f'{y:.1f}M', (x, y), textcoords='offset points',
+                    xytext=(0, -14), ha='center', fontsize=8, color='#D55E00')
+
+ax.set_title('Trajetória da Dívida Consolidada (RGF Anexo 02)')
+ax.set_ylabel('Valor (R$ milhões)')
+ax.set_xlabel('Ano')
+ax.legend(loc='upper left')
+ax.grid(True, linestyle='--', alpha=0.6)
 plt.tight_layout()
 plt.show()
 ```
 
+    
+    DC bruta extraída (R$):
+    exercicio
+    2019   14,591,827.85
+    2020   12,650,479.49
+    2021    9,365,141.45
+    2022    4,814,293.15
+    2023   48,242,503.77
+    2024   32,180,347.69
+    2025   34,619,038.27
+    Name: valor, dtype: float64
+    
+    DCL extraída (R$):
+    exercicio
+    2019     7,448,283.95
+    2020     2,734,200.64
+    2021   -14,410,762.57
+    2022   -16,492,908.32
+    2023    66,097,109.37
+    2024    52,585,944.34
+    2025     1,282,177.67
+    Name: valor, dtype: float64
+
+
 
     
-![png](output_20_0.png)
+![png](output_20_1.png)
     
 
 
@@ -958,8 +1109,6 @@ plt.show()
 
 
 ```python
-# Extrair dívida do RGF (Anexo 06)
-# Extrair dívida do RGF (Anexo 02)
 divida = rgf[(rgf['anexo'].str.contains('Anexo 02')) & 
              (rgf['coluna'].str.contains('Até o 3º')) &
              ((rgf['conta'].str.contains('Passivo Atuarial', case=True)) |
@@ -986,30 +1135,56 @@ plt.show()
 
 ### Precatórios
 
+O Manual (seção 2.2.6.2) trata precatórios como componente do passivo (dívida).
+
 
 ```python
-# Extrair dívida do RGF (Anexo 02)
-divida = rgf[(rgf['anexo'].str.contains('Anexo 02')) & 
-             (rgf['coluna'].str.contains('Até o 3º')) &
-             (rgf['periodo'] == 3) &
-             ((rgf['conta'].str.contains('Precatórios', case=True)))].copy()
+base02 = rgf[rgf['anexo'].astype(str).str.contains('Anexo 02', case=False, na=False)].copy()
 
-# --- ALTERAÇÃO CRUCIAL AQUI --- 
-# Aplicar a inversão SOMENTE nos valores negativos
-def ajustar_sinal(valor):
-    """Multiplica por -1 apenas se o valor for negativo"""
-    return valor * -1 if valor < 0 else valor
+precatorios = base02[
+    (base02['periodo'] == 3) &
+    (base02['coluna'].astype(str).str.contains(
+        r'Saldo do exerc[ií]cio corrente|SALDO DO EXERC[IÍ]CIO CORRENTE|Até o 3º',
+        case=False, na=False)) &
+    (base02['conta'].astype(str).str.contains('Precatór', case=False, na=False))
+].copy()
 
-# Aplicar a função à coluna de valor
-divida['valor_nominal'] = divida['valor'].apply(ajustar_sinal)
-# --- FIM DA ALTERAÇÃO ---
+# Fallback: se vazio, afrouxar a coluna (usar qualquer saldo do exercício corrente)
+if precatorios.empty:
+    print("\nATENÇÃO: filtro estrito vazio. Tentando fallback só por 'Precatór' + periodo 3...")
+    precatorios = base02[
+        (base02['periodo'] == 3) &
+        (base02['conta'].astype(str).str.contains('Precatór', case=False, na=False))
+    ].copy()
 
-# Usar a nova coluna 'valor_nominal' na pivot_table
-divida_agg = divida.pivot_table(index='exercicio', columns='conta', values='valor_nominal', aggfunc='sum')
+if precatorios.empty:
+    raise ValueError(
+        "Nenhuma linha de Precatórios encontrada no RGF Anexo 02 com periodo=3. "
+        "Verifique os rótulos impressos acima e ajuste o filtro."
+    )
 
+# Precatórios são passivo: usar módulo do valor (estoque)
+precatorios['valor_estoque'] = precatorios['valor'].abs()
+
+# Pivot seguro: max evita duplicação; fillna(0) evita NaN no gráfico
+prec_agg = (
+    precatorios
+    .pivot_table(index='exercicio', columns='conta',
+                 values='valor_estoque', aggfunc='max')
+    .fillna(0)
+)
+
+# Garantir que há dados numéricos
+if prec_agg.empty or prec_agg.select_dtypes(include='number').shape[1] == 0:
+    raise ValueError("prec_agg sem dados numéricos. Inspecione 'precatorios' acima.")
+
+print("\nPrecatórios agregados (R$):")
+print(prec_agg)
+
+# Gráfico ---
 plt.figure(figsize=(12, 6))
-divida_agg.plot(kind='bar', stacked=True, ax=plt.gca())
-plt.title('Precatórios (2019-2024) - valores nominais')
+prec_agg.plot(kind='bar', stacked=True, ax=plt.gca())
+plt.title('Precatórios — saldo do exercício corrente (RGF Anexo 02)')
 plt.ylabel('Valor (R$)')
 plt.xlabel('Ano')
 plt.gca().yaxis.set_major_formatter(formatter)
@@ -1018,39 +1193,167 @@ plt.tight_layout()
 plt.show()
 ```
 
+    
+    Precatórios agregados (R$):
+    conta      Precatórios Anteriores a 05/05/2000  \
+    exercicio                                        
+    2019                                273,612.45   
+    2020                                266,079.36   
+    2021                                266,468.97   
+    2022                                 92,036.55   
+    2023                                562,925.10   
+    2025                                      0.00   
+    
+    conta      Precatórios Posteriores a 05/05/2000 (Não incluídos na DC)  \
+    exercicio                                                               
+    2019                                              146,921.61            
+    2020                                              119,377.72            
+    2021                                              119,377.72            
+    2022                                            2,085,104.50            
+    2023                                              168,625.54            
+    2025                                            8,361,965.25            
+    
+    conta      Precatórios Posteriores a 05/05/2000 (inclusive) Vencidos e Não Pagos  
+    exercicio                                                                         
+    2019                                               27,900.82                      
+    2020                                              750,538.00                      
+    2021                                               30,133.41                      
+    2022                                                    0.00                      
+    2023                                              134,050.28                      
+    2025                                                    0.00                      
+
+
 
     
-![png](output_24_0.png)
+![png](output_24_1.png)
     
 
 
 ### Restos a Pagar Processados
 
+Conforme Manual (seção 2.2.6.2), RAP processados são dedução para fins de DCL; plotar como valor positivo (módulo) evita confusão visual e reflete a natureza de dedução.
+
 
 ```python
-# Extrair dívida do RGF (Anexo 06)
-# Extrair dívida do RGF (Anexo 02)
-rap = rgf[(rgf['anexo'].str.contains('Anexo 02')) & 
-             (rgf['coluna'].str.contains('Até o 3º')) &
-             (rgf['periodo'] == 3) &
-             ((rgf['conta'].str.contains('Restos a Pagar Processados', case=True)))]
+# Filtro tolerante do anexo ---
+base02 = rgf[
+    rgf['anexo'].astype(str).str.contains('Anexo 02', case=False, na=False)
+].copy()
 
-rap_agg = rap.pivot_table(index='exercicio', columns='conta', values='valor', aggfunc='sum')
+# --- 2. Filtro estrito (com tolerância de acentuação/capitalização) ---
+rap = base02[
+    (base02['periodo'] == 3) &
+    (base02['coluna'].astype(str).str.contains(
+        r'Saldo do exerc[ií]cio corrente|SALDO DO EXERC[IÍ]CIO CORRENTE|Até o 3º',
+        case=False, na=False)) &
+    (base02['conta'].astype(str).str.contains(
+        r'Restos a Pagar Processados', case=False, na=False))
+].copy()
 
-plt.figure(figsize=(12, 6))
-rap_agg.plot(kind='bar', stacked=True, ax=plt.gca())
-plt.title('Restos a Pagar Processados (2019-2024)')
-plt.ylabel('Valor (R$)')
-plt.xlabel('Ano')
-plt.gca().yaxis.set_major_formatter(formatter)
-plt.xticks(rotation=45)
+# Fallback: se vazio, afrouxar a coluna ---
+if rap.empty:
+    print("\nATENÇÃO: filtro estrito vazio. Tentando fallback só por 'Restos a Pagar Processados' + periodo 3...")
+    rap = base02[
+        (base02['periodo'] == 3) &
+        (base02['conta'].astype(str).str.contains(
+            r'Restos a Pagar Processados', case=False, na=False))
+    ].copy()
+
+if rap.empty:
+    raise ValueError(
+        "Nenhuma linha de 'Restos a Pagar Processados' encontrada no RGF Anexo 02 com periodo=3. "
+        "Verifique os rótulos impressos acima e ajuste o filtro."
+    )
+
+# RAP processados são dedução da DCL: reportar em módulo
+rap['valor_deducao'] = rap['valor'].abs()
+
+# Pivot seguro + reindex para garantir todos os anos
+rap_agg = (
+    rap.pivot_table(index='exercicio', columns='conta',
+                    values='valor_deducao', aggfunc='max')
+    .fillna(0)
+)
+
+todos_anos = sorted(rgf['exercicio'].dropna().unique())
+rap_agg = rap_agg.reindex(todos_anos, fill_value=0)
+
+# Garantir que há dados numéricos
+if rap_agg.empty or rap_agg.select_dtypes(include='number').shape[1] == 0:
+    raise ValueError("rap_agg sem dados numéricos. Inspecione 'rap' acima.")
+
+print("\nRestos a Pagar Processados agregados (R$):")
+print(rap_agg)
+
+# Formatter adequado (R$ mil / R$ milhões)
+def format_brl(x, pos=None):
+    if abs(x) >= 1e6:
+        return f'R${x/1e6:,.1f}M'
+    elif abs(x) >= 1e3:
+        return f'R${x/1e3:,.0f}K'
+    else:
+        return f'R${x:,.0f}'
+
+formatter_fino = FuncFormatter(format_brl)
+
+# Gráfico com rótulos de valor
+fig, ax = plt.subplots(figsize=(14, 7))
+rap_agg.plot(kind='bar', stacked=True, ax=ax, color='#E69F00', width=0.75)
+
+# Rotular cada segmento
+for container in ax.containers:
+    for rect in container:
+        h = rect.get_height()
+        if h > 0:
+            ax.annotate(
+                format_brl(h),
+                (rect.get_x() + rect.get_width()/2, rect.get_y() + h/2),
+                ha='center', va='center',
+                fontsize=8, color='white', fontweight='bold'
+            )
+
+# Rotular total no topo
+totais = rap_agg.sum(axis=1)
+for i, (ano, total) in enumerate(totais.items()):
+    if total > 0:
+        ax.annotate(
+            f'Total: {format_brl(total)}',
+            (i, total),
+            ha='center', va='bottom',
+            fontsize=9, fontweight='bold', color='black'
+        )
+    else:
+        ax.annotate('sem dados', (i, 0),
+                    ha='center', va='bottom', fontsize=8,
+                    color='gray', style='italic')
+
+ax.set_title('Restos a Pagar Processados — dedução da DCL (RGF Anexo 02)')
+ax.set_ylabel('Valor (R$)')
+ax.set_xlabel('Ano')
+ax.yaxis.set_major_formatter(formatter_fino)
+ax.set_xticklabels([str(a) for a in rap_agg.index], rotation=45)
+ax.legend(title='Conta', bbox_to_anchor=(1.02, 1), loc='upper left')
+ax.grid(True, axis='y', linestyle='--', alpha=0.6)
 plt.tight_layout()
 plt.show()
 ```
 
+    
+    Restos a Pagar Processados agregados (R$):
+    conta      (-) Restos a Pagar Processados
+    exercicio                                
+    2019                         2,487,120.41
+    2020                           789,527.73
+    2021                         2,391,407.83
+    2022                         4,823,397.79
+    2023                        21,966,618.44
+    2024                        26,475,920.23
+    2025                        14,358,072.88
+
+
 
     
-![png](output_26_0.png)
+![png](output_26_1.png)
     
 
 
@@ -1058,39 +1361,54 @@ plt.show()
 
 ### Despesa de Pessoal vs Receita Corrente Líquida
 
+O Manual (seção 2.2.2.1.2 "Deduções da RCL") e a LRF (art. 19-20) definem que a RCL é base para o limite de DTP. O RGF Anexo 06 já traz a coluna % (a/b) calculada; recalcular com filtros genéricos introduz erro. O limite de 54% é para o Poder Executivo municipal; para o Legislativo é 6%, e para Estados 60%/3%. 
+
 
 ```python
-# Extrair dados do RGF
-pessoal = rgf[(rgf['anexo'].str.contains('Anexo 06')) & 
-            (rgf['coluna'].str.contains('VALOR')) &
-            (rgf['periodo'] == 3) &
-            ((rgf['conta'].str.fullmatch('Despesa Total com Pessoal - DTP', case=True)))]
+base_rgf06 = rgf[
+    (rgf['anexo'] == 'RGF-Anexo 06') &
+    (rgf['periodo'] == 3) &
+    (rgf['coluna'].str.contains('VALOR|Valor', case=False, na=False))
+].copy()
 
-rcl = rgf[(rgf['anexo'].str.contains('Anexo 06')) & 
-            (rgf['coluna'].str.contains('VALOR ATÉ O QUADRIMESTRE', case=False)) &
-            (rgf['periodo'] == 3) &
-            ((rgf['conta'].str.fullmatch('Receita Corrente Líquida', case=True)))]
+# DTP: conta específica
+pessoal = base_rgf06[
+    base_rgf06['conta'].str.fullmatch(r'Despesa Total com Pessoal\s*-\s*DTP', case=False, na=False)
+].copy()
 
-# Calcular relação
-relacao = pessoal.groupby('exercicio')['valor'].sum() / rcl.groupby('exercicio')['valor'].sum() * 100
+# RCL: conta específica
+rcl = base_rgf06[
+    base_rgf06['conta'].str.fullmatch(r'Receita Corrente Líquida', case=False, na=False)
+].copy()
 
-# Gráfico com limite da LRF
-plt.figure(figsize=(10, 6))
-bars = plt.bar(relacao.index, relacao.values)
-plt.axhline(y=54, color='red', linestyle='--', label='Limite LRF (54%)')
+# Se vazio, listar contas disponíveis para diagnóstico
+if pessoal.empty or rcl.empty:
+    print("Contas disponíveis no Anexo 06:")
+    print(base_rgf06['conta'].unique())
 
-# Colorir barras acima do limite
-for bar in bars:
-    if bar.get_height() > 54:
-        bar.set_color('red')
+# Agregar por ano (max evita duplicação)
+pessoal_agg = pessoal.groupby('exercicio')['valor'].max()
+rcl_agg = rcl.groupby('exercicio')['valor'].max()
 
-plt.title('Despesa de Pessoal / Receita Corrente Líquida (%)')
-plt.ylabel('Percentual')
-plt.xlabel('Ano')
-plt.legend()
-plt.grid(True, axis='y')
+# Calcular % DTP/RCL
+relacao = (pessoal_agg / rcl_agg * 100).dropna()
+
+# Gráfico 1: % DTP/RCL com limite LRF (54% para Executivo municipal)
+fig, ax = plt.subplots(figsize=(10, 6))
+bars = ax.bar(relacao.index.astype(str), relacao.values,
+              color=['#D55E00' if v > 54 else '#0072B2' for v in relacao.values])
+ax.axhline(y=54, color='red', linestyle='--', linewidth=2, label='Limite LRF (54%)')
+for i, v in enumerate(relacao.values):
+    ax.text(i, v + 0.5, f'{v:.1f}%', ha='center', fontsize=9, fontweight='bold')
+ax.set_title('Despesa Total com Pessoal / RCL (%) — RGF Anexo 06')
+ax.set_ylabel('Percentual (%)')
+ax.set_xlabel('Ano')
+ax.legend()
+ax.grid(True, axis='y')
 plt.tight_layout()
 plt.show()
+
+
 ```
 
 
@@ -1101,76 +1419,42 @@ plt.show()
 
 
 ```python
-# Extrair dados do RGF
-pessoal = rgf[(rgf['anexo'].str.contains('Anexo 06')) & 
-            (rgf['coluna'].str.contains('VALOR')) &
-            (rgf['periodo'] == 3) &
-            ((rgf['conta'].str.fullmatch('Despesa Total com Pessoal - DTP', case=True)))]
-
-rcl = rgf[(rgf['anexo'].str.contains('Anexo 06')) & 
-            (rgf['coluna'].str.contains('VALOR ATÉ O QUADRIMESTRE', case=False)) &
-            (rgf['periodo'] == 3) &
-            ((rgf['conta'].str.fullmatch('Receita Corrente Líquida', case=True)))]
-
-# Agrupar por ano
-pessoal_agg = pessoal.groupby('exercicio')['valor'].sum()
-rcl_agg = rcl.groupby('exercicio')['valor'].sum()
-
-# Criar DataFrame para plotagem - barra completa representa a RCL
+# Gráfico 2: RCL vs DTP (barras empilhadas)
 df = pd.DataFrame({
     'Despesa com Pessoal': pessoal_agg,
-    'RCL': rcl_agg - pessoal_agg
-})
+    'Demais Receitas (RCL - DTP)': rcl_agg - pessoal_agg
+}).dropna()
 
-# Gráfico empilhado com formatação completa
 fig, ax = plt.subplots(figsize=(14, 8))
+df.plot(kind='bar', stacked=True, color=['#0072B2', '#E69F00'], ax=ax)
+ax.set_title('RCL vs Despesa Total com Pessoal (RGF Anexo 06)')
+ax.set_ylabel('Valor (R$)')
+ax.set_xlabel('Ano')
+ax.yaxis.set_major_formatter(formatter)
+ax.set_xticklabels(df.index.astype(str), rotation=45)
 
-# Plotar barras empilhadas - altura total = RCL
-bars = df.plot(kind='bar', stacked=True, color=['#0072B2', '#E69F00'], ax=ax)
-plt.title('Receita Corrente Líquida vs Despesa Total com Pessoal')
-plt.ylabel('Valor (R$)')
-plt.xlabel('Ano')
-plt.gca().yaxis.set_major_formatter(formatter)
-plt.xticks(rotation=45)
-
-# Adicionar valores formatados em cada segmento das barras
+# Anotar valores e linha de limite por ano
 for i, (idx, row) in enumerate(df.iterrows()):
-    # Valor da despesa com pessoal
     if row['Despesa com Pessoal'] > 0:
-        ax.text(i, row['Despesa com Pessoal'] / 2, 
-                f'{row["Despesa com Pessoal"]:,.0f}',
-                ha='center', va='center', fontsize=9, fontweight='bold',
-                color='white')
-    
-    # Valor da RCL (acima da despesa)
-    if row['RCL'] > 0:
-        ax.text(i, row['Despesa com Pessoal'] + row['RCL'] / 2,
-                f'{row["RCL"]:,.0f}',
-                ha='center', va='center', fontsize=9, fontweight='bold',
-                color='white')
+        ax.text(i, row['Despesa com Pessoal']/2,
+                f'{row["Despesa com Pessoal"]/1e6:.1f}M',
+                ha='center', va='center', fontsize=8, color='white', fontweight='bold')
+    if row['Demais Receitas (RCL - DTP)'] > 0:
+        ax.text(i, row['Despesa com Pessoal'] + row['Demais Receitas (RCL - DTP)']/2,
+                f'{row["Demais Receitas (RCL - DTP)"]/1e6:.1f}M',
+                ha='center', va='center', fontsize=8, color='white', fontweight='bold')
+    # Linha de 54% da RCL deste ano
+    limite = rcl_agg.loc[idx] * 0.54
+    ax.plot([i - 0.4, i + 0.4], [limite, limite], color='red', linestyle='--', linewidth=2)
 
-# Adicionar linha tracejada do limite de 54% para cada ano
-for i, (ano, valor_rcl) in enumerate(rcl_agg.items()):
-    limite_54 = valor_rcl * 0.54
-    ax.axhline(y=limite_54, xmin=(i + 0.8)/len(rcl_agg), xmax=(i + 0.2)/len(rcl_agg), 
-               color='red', linestyle='--', linewidth=2, alpha=0.8)
-
-# Adicionar legenda para as barras (vermelho e verde) no canto superior esquerdo
-legend_elements_barras = [
-    plt.Rectangle((0,0),1,1, facecolor='#0072B2', edgecolor='#0072B2', label='Despesa com Pessoal'),
-    plt.Rectangle((0,0),1,1, facecolor='#E69F00', edgecolor='#E69F00', label='Receita Corrente Líquida')
+legend_barras = [
+    plt.Rectangle((0,0),1,1, facecolor='#0072B2', label='Despesa com Pessoal'),
+    plt.Rectangle((0,0),1,1, facecolor='#E69F00', label='RCL - DTP')
 ]
-
-# Adicionar legenda para a linha de limite (tracejada vermelha)
-legend_elements_limite = [
-    Line2D([0], [0], color='red', linestyle='--', linewidth=2, label='Limite Fiscal (54% da RCL)')
-]
-
-# Criar duas legendas separadas
-primeira_legenda = ax.legend(handles=legend_elements_barras, loc='upper left', fontsize=11)
-ax.add_artist(primeira_legenda)  # Manter a primeira legenda no gráfico
-ax.legend(handles=legend_elements_limite, loc='upper center', fontsize=10)
-
+leg1 = ax.legend(handles=legend_barras, loc='upper left')
+ax.add_artist(leg1)
+ax.legend(handles=[Line2D([0],[0], color='red', linestyle='--', linewidth=2,
+                          label='Limite 54% da RCL (LRF art. 20)')], loc='upper center')
 plt.tight_layout()
 plt.show()
 ```
@@ -1183,19 +1467,26 @@ plt.show()
 
 ### Liquidez e Capacidade de Pagamento
 
+O Manual (seção 2.2.4.1 "Disponibilidade de Caixa") e o MCASP definem o plano de contas; usar cod_conta evita capturar subcontas ou descrições que contenham o termo.
+
 
 ```python
-# Extrair ativo e passivo circulante do DCA
-ativo_circ = dca[dca['conta'].str.contains('Ativo Circulante', case=False)]
-passivo_circ = dca[dca['conta'].str.contains('Passivo Circulante', case=False)]
+# Usar cod_conta exato do plano de contas (MCASP)
+ativo_circ = dca[dca['cod_conta'] == 'P1.1.0.0.0.00.00']
+passivo_circ = dca[dca['cod_conta'] == 'P2.1.0.0.0.00.00']
 
-# Calcular liquidez
-liquidez = ativo_circ.groupby('exercicio')['valor'].sum() / passivo_circ.groupby('exercicio')['valor'].sum()
+if ativo_circ.empty:
+    ativo_circ = dca[dca['conta'].str.fullmatch(r'1\.1\.0\.0\.0\.00\.00 - Ativo Circulante', case=False, na=False)]
+if passivo_circ.empty:
+    passivo_circ = dca[dca['conta'].str.fullmatch(r'2\.1\.0\.0\.0\.00\.00 - Passivo Circulante', case=False, na=False)]
+
+liquidez = (ativo_circ.groupby('exercicio')['valor'].max() /
+            passivo_circ.groupby('exercicio')['valor'].max()).dropna()
 
 plt.figure(figsize=(10, 6))
-plt.plot(liquidez.index, liquidez.values, marker='o')
-plt.axhline(y=1, color='red', linestyle='--', label='Limite de Solvência')
-plt.title('Índice de Liquidez Corrente (2019-2025)')
+plt.plot(liquidez.index.astype(str), liquidez.values, marker='o', linewidth=2.5)
+plt.axhline(y=1, color='red', linestyle='--', label='Limite de Solvência (LC = 1)')
+plt.title('Índice de Liquidez Corrente (DCA)')
 plt.ylabel('Ativo Circulante / Passivo Circulante')
 plt.xlabel('Ano')
 plt.legend()
@@ -1214,49 +1505,50 @@ plt.show()
 
 ### Composição das Receitas
 
+O Manual (seção 2.2.2.1) e o MDF definem as categorias econômicas de receita.
+
 
 ```python
-# Aplicar o filtro primeiro
-receitas_cat = rreo[(rreo['anexo'].str.contains('Anexo 01')) &
-                    (rreo['coluna'].str.contains('Até o Bimestre')) &
-                    (rreo['periodo'] == 6) &
-                    ((rreo['conta'].str.contains('Receita|Multa|Indeniza|Imposto|Taxa|Aliena|Opera| \
-                                                  Valor|Serviço|Tribut|Contrib|Transfer|Patrimon', 
-                                                 case=True, 
-                                                 regex=True)))].copy()
+categorias_macro = {
+    'Receitas Tributárias': r'RECEITAS TRIBUTÁRIAS',
+    'Contribuições': r'CONTRIBUIÇÕES',
+    'Receitas Patrimoniais': r'RECEITA PATRIMONIAL',
+    'Receitas Agropecuárias': r'RECEITA AGROPECUÁRIA',
+    'Receitas Industriais': r'RECEITA INDUSTRIAL',
+    'Receitas de Serviços': r'RECEITAS DE SERVIÇOS',
+    'Transferências Correntes': r'TRANSFERÊNCIAS CORRENTES',
+    'Outras Receitas Correntes': r'OUTRAS RECEITAS CORRENTES',
+    'Operações de Crédito': r'OPERAÇÕES DE CRÉDITO',
+    'Alienação de Bens': r'ALIENAÇÃO DE BENS',
+    'Amortização de Empréstimos': r'AMORTIZAÇÃO DE EMPRÉSTIMOS',
+    'Transferências de Capital': r'TRANSFERÊNCIAS DE CAPITAL',
+    'Outras Receitas de Capital': r'OUTRAS RECEITAS DE CAPITAL',
+}
 
+base_rec = rreo[
+    (rreo['anexo'] == 'RREO-Anexo 01') &
+    (rreo['coluna'].str.contains('Até o Bimestre', case=False, na=False)) &
+    (rreo['periodo'] == 6)
+].copy()
 
-# Definir categorias macro para as receitas
-def categorizar_macro_receita(conta):
-    conta = str(conta).lower()
-    if any(palavra in conta for palavra in ['tribut', 'imposto', 'iss', 'iptu', 'itbi']):
-        return 'Receitas Tributárias'
-    elif any(palavra in conta for palavra in ['contribuição', 'melhoria', 'taxa']):
-        return 'Contribuições e Taxas'
-    elif any(palavra in conta for palavra in ['transferência', 'convênio', 'fpm', 'fpe', 'royalties']):
-        return 'Transferências'
-    elif any(palavra in conta for palavra in ['patrimônio', 'aluguel', 'dividendo', 'renda']):
-        return 'Receitas Patrimoniais'
-    elif any(palavra in conta for palavra in ['serviço', 'tarifa', 'venda']):
-        return 'Receitas de Serviços'
-    else:
-        return 'Outras Receitas'
+linhas = []
+for categoria, padrao in categorias_macro.items():
+    sel = base_rec[base_rec['conta'].str.fullmatch(padrao, case=False, na=False)]
+    if not sel.empty:
+        serie = sel.groupby('exercicio')['valor'].max()
+        serie.name = categoria
+        linhas.append(serie)
 
-# Aplicar a categorização
-receitas_cat['macro_categoria'] = receitas_cat['conta'].apply(categorizar_macro_receita)
+receitas_macro = pd.concat(linhas, axis=1).fillna(0)
 
-# Agrupar por macro categoria
-receitas_macro = receitas_cat.groupby(['exercicio', 'macro_categoria'])['valor'].sum().unstack()
-
-# Plotar com as categorias macro
 plt.figure(figsize=(12, 6))
 receitas_macro.plot(kind='bar', stacked=True, ax=plt.gca())
-plt.title('Composição das Receitas por Fonte (2019-2025)')
+plt.title('Composição das Receitas por Categoria Econômica (RREO Anexo 01)')
 plt.ylabel('Valor (R$)')
 plt.xlabel('Ano')
 plt.gca().yaxis.set_major_formatter(formatter)
 plt.xticks(rotation=45)
-plt.legend(title='Categorias de Receita', bbox_to_anchor=(1.05, 1), loc='upper left')
+plt.legend(title='Categoria', bbox_to_anchor=(1.05, 1), loc='upper left')
 plt.tight_layout()
 plt.show()
 ```
@@ -1269,22 +1561,88 @@ plt.show()
 
 ### Distribuição das Despesas por Função
 
+No Anexo 02, a coluna de despesa por função é a empenhada. O Manual (seção 2.2.3, conceitos MCASP/MDF) estabelece que a despesa orçamentária é a empenhada; usar "liquidada" ou "paga" distorce a análise funcional.
+
 
 ```python
-# Extrair despesas por função
-despesas_func = rreo[rreo['anexo'].str.contains('Anexo 02') & 
-                 rreo['conta'].str.contains('Educação|Saúde|Assistência|Segurança|Urbanismo', case=False)]
+# Filtro tolerante do anexo e da coluna
+base_func = rreo[
+    (rreo['anexo'].astype(str).str.contains('Anexo 02', case=False, na=False)) &
+    (rreo['periodo'] == 6) &
+    (rreo['coluna'].astype(str).str.contains(
+        r'DESPESAS EMPENHADAS ATÉ O BIMESTRE', case=False, na=False))
+].copy()
 
-despesas_agg = despesas_func.groupby(['exercicio', 'conta'])['valor'].sum().unstack()
+# Diagnóstico: inspecionar rótulos reais antes de filtrar
+if base_func.empty:
+    print("ATENÇÃO: nenhuma linha do RREO Anexo 02 com 'DESPESAS EMPENHADAS ATÉ O BIMESTRE'.")
+    print("Anexos com '02':", [a for a in rreo['anexo'].dropna().unique() if '02' in str(a)])
+    print("Colunas disponíveis:", rreo['coluna'].dropna().unique()[:20])
+    print("Contas (primeiras 30):", rreo['conta'].dropna().unique()[:30])
+
+# Lista de funções (rótulos exatos do MDF / plano de contas)
+funcoes = [
+    'Educação', 'Saúde', 'Assistência Social', 'Segurança Pública',
+    'Urbanismo', 'Saneamento', 'Gestão Ambiental', 'Transporte',
+    'Cultura', 'Desporto e Lazer', 'Encargos Especiais', 'Administração',
+    'Judiciária', 'Essencial à Justiça', 'Relações Exteriores',
+    'Trabalho', 'Energia', 'Comunicações', 'Direitos da Cidadania',
+    'Habitação', 'Ciência e Tecnologia', 'Agricultura', 'Indústria',
+    'Comércio e Serviços', 'Previdência Social', 'Saúde (funcional)',
+]
+
+# Selecionar por função, tolerando prefixo numérico e capitalização
+linhas = []
+for f in funcoes:
+    # Aceita "Educação" ou "12 - Educação" ou "12. Educação"
+    padrao = rf'^\s*(\d+\s*[-\.]?\s*)?{re.escape(f)}\s*$'
+    sel = base_func[
+        base_func['conta'].astype(str).str.match(padrao, case=False, na=False)
+    ]
+    if not sel.empty:
+        serie = sel.groupby('exercicio')['valor'].max()
+        serie.name = f
+        linhas.append(serie)
+
+# Montar DataFrame e garantir alinhamento de anos
+if not linhas:
+    raise ValueError(
+        "Nenhuma função encontrada. Verifique os rótulos de 'conta' impressos acima "
+        "e ajuste a lista 'funcoes'."
+    )
+
+despesas_func = pd.concat(linhas, axis=1).fillna(0)
+
+# Garantir que todos os anos apareçam (inclusive 2024 se ausente)
+todos_anos = sorted(rreo['exercicio'].dropna().unique())
+despesas_func = despesas_func.reindex(todos_anos, fill_value=0)
 
 # Gráfico de 100% empilhado
-(despesas_agg.div(despesas_agg.sum(axis=1), axis=0)*100).plot(
-    kind='bar', stacked=True, figsize=(12, 6))
-plt.title('Distribuição percentual das Despesas por função (2019-2025)')
-plt.ylabel('Percentual (%)')
-plt.xlabel('Ano')
-plt.legend(title='Função', bbox_to_anchor=(1.05, 1))
-plt.xticks(rotation=45)
+fig, ax = plt.subplots(figsize=(14, 8))
+
+# Normalizar para 100%
+totais = despesas_func.sum(axis=1)
+despesas_pct = despesas_func.div(totais.replace(0, np.nan), axis=0) * 100
+despesas_pct = despesas_pct.fillna(0)
+
+despesas_pct.plot(kind='bar', stacked=True, ax=ax, width=0.8)
+
+ax.set_title('Distribuição percentual das Despesas por Função (RREO Anexo 02)')
+ax.set_ylabel('Percentual (%)')
+ax.set_xlabel('Ano')
+ax.set_xticklabels([str(a) for a in despesas_pct.index], rotation=45)
+ax.legend(title='Função', bbox_to_anchor=(1.02, 1), loc='upper left', fontsize=8)
+ax.grid(True, axis='y', linestyle='--', alpha=0.6)
+
+# Anotar total em R$ no topo de cada barra (transparência do valor absoluto)
+for i, (ano, total) in enumerate(totais.items()):
+    if total > 0:
+        ax.annotate(
+            f'Total: R${total/1e6:,.1f}M',
+            (i, 100.5),
+            ha='center', va='bottom', fontsize=8, fontweight='bold'
+        )
+
 plt.tight_layout()
 plt.show()
 ```
@@ -1297,16 +1655,33 @@ plt.show()
 
 ### Investimentos Realizados
 
+Seção 2.2.3 (Despesas): a despesa orçamentária segue MCASP; Investimentos é o grupo 4 da natureza da despesa. O Manual distingue despesa de capital (grupos 4, 5, 6) de despesa corrente (grupos 1, 2, 3).
+
 
 ```python
-# Extrair investimentos
-investimentos = rreo[rreo['conta'].str.contains('Invest|Obras|Equip', case=False)]
+investimentos = rreo[
+    (rreo['anexo'].astype(str).str.contains('Anexo 01', case=False, na=False)) &
+    (rreo['coluna'].astype(str).str.contains(
+        r'DESPESAS EMPENHADAS ATÉ O BIMESTRE', case=False, na=False)) &
+    (rreo['periodo'] == 6) &
+    (rreo['conta'].astype(str).str.fullmatch(
+        r'INVESTIMENTOS', case=False, na=False))
+].copy()
 
-invest_agg = investimentos.groupby('exercicio')['valor'].sum()
+if investimentos.empty:
+    print("ATENÇÃO: 'INVESTIMENTOS' não encontrado no Anexo 01.")
+    print("Contas com 'INVEST':",
+          [c for c in rreo['conta'].dropna().unique() if 'INVEST' in c.upper()][:20])
+
+invest_agg = investimentos.groupby('exercicio')['valor'].max()  # max evita duplicação
+
+# Garantir todos os anos
+todos_anos = sorted(rreo['exercicio'].dropna().unique())
+invest_agg = invest_agg.reindex(todos_anos, fill_value=0)
 
 plt.figure(figsize=(10, 6))
-plt.bar(invest_agg.index, invest_agg.values/1e6)
-plt.title('Investimentos realizados (2019-2025)')
+plt.bar(invest_agg.index.astype(str), invest_agg.values/1e6, color='#009E73')
+plt.title('Investimentos (grupo 4) — despesa empenhada (RREO Anexo 01)')
 plt.ylabel('Valor (R$ milhões)')
 plt.xlabel('Ano')
 plt.grid(True, axis='y')
@@ -1324,80 +1699,251 @@ plt.show()
 
 ### Indicadores de Endividamento
 
+* Seção 2.2.6.2 (Análise da Dívida Consolidada): o Manual define DC e DCL como conceitos distintos; a RCL é a base de comparação.
+
+* Seção 2.2.2.1.2 (Deduções da RCL): a RCL é apurada conforme MDF, não é a receita total.
+
+* Resolução do Senado nº 40/2001: limite de 120% da RCL para DC. Usar RCL (não receita total) é obrigatório.
+
 
 ```python
-# Calcular relação Dívida/Receita
-divida_total = divida_agg.sum(axis=1)
-receita_total = rec_agg
-relacao_divida = divida_total / receita_total * 100
+# Base do Anexo 02 
+base02 = rgf[
+    rgf['anexo'].astype(str).str.contains('Anexo 02', case=False, na=False)
+].copy()
 
-plt.figure(figsize=(10, 6))
-plt.plot(relacao_divida.index, relacao_divida.values, marker='o')
-plt.axhline(y=120, color='red', linestyle='--', label='Limite Recomendado (120%)')
-plt.title('Relação Dívida Pública / Receita Total (%)')
-plt.ylabel('Percentual')
-plt.xlabel('Ano')
-plt.legend()
-plt.grid(True)
+# Função de extração robusta
+def extrair_saldo_anexo02(regex_conta):
+    """Extrai o saldo do exercício corrente de uma conta do RGF Anexo 02.
+    Tenta: (a) coluna 'Saldo do exercício corrente'; (b) 'Até o 3º Quadrimestre';
+    (c) qualquer coluna. Retorna Series indexada por exercicio."""
+    filtros_coluna = [
+        r'Saldo do exerc[ií]cio corrente|SALDO DO EXERC[IÍ]CIO CORRENTE',
+        r'Até o 3º Quadrimestre',
+        r'.*',  # qualquer coluna
+    ]
+    for regex_col in filtros_coluna:
+        sel = base02[
+            (base02['periodo'] == 3) &
+            (base02['coluna'].astype(str).str.contains(regex_col, case=False, na=False)) &
+            (base02['conta'].astype(str).str.contains(regex_conta, case=False, na=False))
+        ]
+        if not sel.empty:
+            return sel.groupby('exercicio')['valor'].max()
+    # Fallback final: sem filtro de período
+    sel = base02[
+        (base02['conta'].astype(str).str.contains(regex_conta, case=False, na=False))
+    ]
+    if sel.empty:
+        print(f"  ATENÇÃO: nenhuma linha para '{regex_conta}'.")
+        return pd.Series(dtype=float)
+    return sel.groupby('exercicio')['valor'].max()
+
+# Extrair DC e DCL (rótulos reais confirmados)
+dc_bruta = extrair_saldo_anexo02(r'DÍVIDA CONSOLIDADA\s*-\s*DC\s*\(I\)')
+dcl      = extrair_saldo_anexo02(r'DÍVIDA CONSOLIDADA LÍQUIDA\s*\(DCL\)')
+
+# Fallback explícito para DC, caso o regex principal falhe
+if dc_bruta.empty:
+    print("Fallback: tentando 'DÍVIDA CONSOLIDADA' sem 'LÍQUIDA'...")
+    dc_bruta = extrair_saldo_anexo02(r'DÍVIDA CONSOLIDADA(?!\s*LÍQUIDA)')
+
+print("\nDC bruta extraída (R$):")
+print(dc_bruta)
+print("\nDCL extraída (R$):")
+print(dcl)
+
+# RCL (RGF Anexo 06)
+rcl = rgf[
+    (rgf['anexo'].astype(str).str.contains('Anexo 06', case=False, na=False)) &
+    (rgf['periodo'] == 3) &
+    (rgf['coluna'].astype(str).str.contains('VALOR|Valor', case=False, na=False)) &
+    (rgf['conta'].astype(str).str.fullmatch(r'Receita Corrente Líquida', case=False, na=False))
+].groupby('exercicio')['valor'].max()
+
+print("\nRCL extraída (R$):")
+print(rcl)
+
+# Alinhar índices
+anos = sorted(set(dc_bruta.index) | set(dcl.index) | set(rcl.index))
+dc_bruta = dc_bruta.reindex(anos, fill_value=0)
+dcl      = dcl.reindex(anos, fill_value=0)
+rcl      = rcl.reindex(anos, fill_value=0)
+
+# Indicadores (%)
+dc_rcl  = (dc_bruta / rcl.replace(0, np.nan) * 100)
+dcl_rcl = (dcl      / rcl.replace(0, np.nan) * 100)
+
+print("\nDC/RCL (%):")
+print(dc_rcl.round(2))
+print("\nDCL/RCL (%):")
+print(dcl_rcl.round(2))
+
+# Gráfico
+fig, ax = plt.subplots(figsize=(11, 6))
+
+# Linhas de DC/RCL e DCL/RCL
+ax.plot(dc_rcl.index.astype(str), dc_rcl.values,
+        marker='o', linewidth=2.5, color='#D55E00',
+        label='DC / RCL (%)')
+ax.plot(dcl_rcl.index.astype(str), dcl_rcl.values,
+        marker='s', linewidth=2.5, color='#0072B2',
+        label='DCL / RCL (%)')
+
+# Rótulos de valor sobre cada ponto (opcional, mas transparente)
+for x, y in zip(dc_rcl.index.astype(str), dc_rcl.values):
+    if pd.notna(y):
+        ax.annotate(f'{y:.1f}%', (x, y), textcoords='offset points',
+                    xytext=(0, 8), ha='center', fontsize=8, color='#D55E00')
+for x, y in zip(dcl_rcl.index.astype(str), dcl_rcl.values):
+    if pd.notna(y):
+        ax.annotate(f'{y:.1f}%', (x, y), textcoords='offset points',
+                    xytext=(0, -14), ha='center', fontsize=8, color='#0072B2')
+
+# Limite legal (Resolução Senado 40/2001) — 120% da RCL para DC
+ax.axhline(y=120, color='red', linestyle='--', linewidth=2,
+           label='Limite Res. Senado 40/2001 (120% da RCL)')
+ax.axhline(y=0, color='black', linewidth=0.8)
+
+# Formatação
+ax.set_title('Endividamento: DC e DCL sobre RCL (%)')
+ax.set_ylabel('Percentual (%)')
+ax.set_xlabel('Ano')
+ax.set_ylim(bottom=min(0, float(np.nanmin([dc_rcl.min(), dcl_rcl.min()])) * 0.9),
+            top=max(130, float(np.nanmax([dc_rcl.max(), dcl_rcl.max()])) * 1.1))
+ax.legend(loc='upper right')
+ax.grid(True, linestyle='--', alpha=0.6)
+
 plt.tight_layout()
 plt.show()
 ```
 
+    
+    DC bruta extraída (R$):
+    exercicio
+    2019   14,591,827.85
+    2020   12,650,479.49
+    2021    9,365,141.45
+    2022    4,814,293.15
+    2023   48,242,503.77
+    2024   32,180,347.69
+    2025   34,619,038.27
+    Name: valor, dtype: float64
+    
+    DCL extraída (R$):
+    exercicio
+    2019     7,448,283.95
+    2020     2,734,200.64
+    2021   -14,410,762.57
+    2022   -16,492,908.32
+    2023    66,097,109.37
+    2024    52,585,944.34
+    2025     1,282,177.67
+    Name: valor, dtype: float64
+    
+    RCL extraída (R$):
+    exercicio
+    2019   176,174,184.26
+    2020   227,375,349.79
+    2021   248,293,833.78
+    2022   279,115,889.94
+    2023   289,114,191.99
+    2024   331,060,185.69
+    2025   366,134,265.59
+    Name: valor, dtype: float64
+    
+    DC/RCL (%):
+    exercicio
+    2019    8.28
+    2020    5.56
+    2021    3.77
+    2022    1.72
+    2023   16.69
+    2024    9.72
+    2025    9.46
+    Name: valor, dtype: float64
+    
+    DCL/RCL (%):
+    exercicio
+    2019    4.23
+    2020    1.20
+    2021   -5.80
+    2022   -5.91
+    2023   22.86
+    2024   15.88
+    2025    0.35
+    Name: valor, dtype: float64
+
+
 
     
-![png](output_42_0.png)
+![png](output_42_1.png)
     
 
 
 ### Capacidade de Financiamento
 
+* Seção 2.2.2.1.4 (Receita Primária) e 2.2.3 (Despesas): o resultado primário é acima da linha, excluindo juros, encargos, amortizações e, a partir de 2024, o impacto do RPPS (MDF 14ª ed., p. 264).
+
+* O Manual define Necessidade de Financiamento (seção 2.2.3) como déficit primário + amortização + juros.
+
 
 ```python
-# 1. Calcular o resultado primário
-resultado_primario = rec_agg - desp_agg
+rec_financeiras = rreo[
+    (rreo['anexo'].astype(str).str.contains('Anexo 01', case=False, na=False)) &
+    (rreo['coluna'].astype(str).str.contains('Até o Bimestre', case=False, na=False)) &
+    (rreo['periodo'] == 6) &
+    (rreo['conta'].astype(str).str.fullmatch(
+        r'OPERAÇÕES DE CRÉDITO|AMORTIZAÇÃO DE EMPRÉSTIMOS', case=False, na=False))
+].groupby('exercicio')['valor'].max()
 
-# 2. Alternativas para estimar encargos da dívida:
-# Opção 1: Usar 'Parcelamento e Renegociação de Dívidas' como proxy
-encargos_divida = rgf[rgf['conta'].str.contains('Parcelamento e Renegociação de Dívidas', case=False)]\
-                  .groupby('exercicio')['valor'].sum()
+rec_primarias = rec_agg.sub(rec_financeiras.reindex(rec_agg.index, fill_value=0), fill_value=0)
 
-# Opção 2: Se vazio, usar variação da dívida consolidada líquida
-if encargos_divida.empty:
-    divida_liquida = rgf[rgf['conta'].str.contains('DÍVIDA CONSOLIDADA LÍQUIDA', case=False)]\
-                    .groupby('exercicio')['valor'].sum()
-    encargos_divida = divida_liquida.diff().fillna(0)  # Variação anual da dívida
+# Despesas primárias (excluir juros, encargos e amortização)
+desp_financeiras = rreo[
+    (rreo['anexo'].astype(str).str.contains('Anexo 01', case=False, na=False)) &
+    (rreo['coluna'].astype(str).str.contains('DESPESAS EMPENHADAS ATÉ O BIMESTRE',
+                                             case=False, na=False)) &
+    (rreo['periodo'] == 6) &
+    (rreo['conta'].astype(str).str.contains(
+        r'JUROS E ENCARGOS DA DÍVIDA|AMORTIZAÇÃO DA DÍVIDA', case=False, na=False))
+].groupby('exercicio')['valor'].max()
 
-# 3. Calcular necessidade de financiamento
-necessidade = (desp_agg - rec_agg) + encargos_divida.reindex(rec_agg.index, fill_value=0)
+desp_primarias = desp_agg.sub(desp_financeiras.reindex(desp_agg.index, fill_value=0), fill_value=0)
 
-# 4. Gráfico com tratamento para dados ausentes
-plt.figure(figsize=(12, 6))
+# Resultado primário (acima da linha)
+resultado_primario = rec_primarias - desp_primarias
 
-# Converter para milhões e tratar valores negativos
-valores_plot = necessidade/1e6
-cores = np.where(valores_plot > 0, 'red', 'green')
+# Encargos da dívida (juros + amortização)
+encargos_divida = desp_financeiras.reindex(resultado_primario.index, fill_value=0)
 
-plt.bar(necessidade.index.astype(str), valores_plot, color=cores)
-plt.title('Necessidade de Financiamento (2019-2025)\n(Considerando Parcelamento/Renegociação como Proxy para Juros)')
-plt.ylabel('Valor (R$ milhões)')
-plt.xlabel('Ano')
+# Necessidade de financiamento
+necessidade = -resultado_primario + encargos_divida
 
-# Linha de equilíbrio
-plt.axhline(0, color='black', linewidth=0.8)
+# Alinhar e plotar
+anos = sorted(set(rec_primarias.index) | set(desp_primarias.index))
+resultado_primario = resultado_primario.reindex(anos, fill_value=0)
+necessidade = necessidade.reindex(anos, fill_value=0)
 
-plt.grid(True, axis='y')
+fig, ax = plt.subplots(figsize=(12, 6))
+x = np.arange(len(anos))
+width = 0.35
+ax.bar(x - width/2, resultado_primario/1e6, width,
+       label='Resultado Primário (acima da linha)',
+       color=['#009E73' if v >= 0 else '#D55E00' for v in resultado_primario.values])
+ax.bar(x + width/2, necessidade/1e6, width,
+       label='Necessidade de Financiamento',
+       color=['#D55E00' if v > 0 else '#E69F00' for v in necessidade.values])
+ax.axhline(0, color='black', linewidth=0.8)
+ax.set_xticks(x)
+ax.set_xticklabels([str(a) for a in anos])
+ax.set_title('Resultado Primário e Necessidade de Financiamento (R$ milhões)')
+ax.set_ylabel('Valor (R$ milhões)')
+ax.set_xlabel('Ano')
+ax.legend()
+ax.grid(True, axis='y', linestyle='--', alpha=0.6)
 plt.tight_layout()
 plt.show()
-
-# Exibir tabela com os componentes
-print("\nTabela de Componentes (R$ mil):")
-pd.DataFrame({
-    'Receitas': rec_agg/1e6,
-    'Despesas': desp_agg/1e6,
-    'Resultado Primário': (rec_agg - desp_agg)/1e6,
-    'Encargos da Dívida (Proxy)': encargos_divida.reindex(rec_agg.index, fill_value=0)/1e6,
-    'Necessidade de Financiamento': necessidade/1e6
-}).style.format('{:,.2f}')
 ```
 
 
@@ -1406,136 +1952,24 @@ pd.DataFrame({
     
 
 
-    
-    Tabela de Componentes (R$ mil):
-
-
-
-
-
-<style type="text/css">
-</style>
-<table id="T_a47a2">
-  <thead>
-    <tr>
-      <th class="blank level0" >&nbsp;</th>
-      <th id="T_a47a2_level0_col0" class="col_heading level0 col0" >Receitas</th>
-      <th id="T_a47a2_level0_col1" class="col_heading level0 col1" >Despesas</th>
-      <th id="T_a47a2_level0_col2" class="col_heading level0 col2" >Resultado Primário</th>
-      <th id="T_a47a2_level0_col3" class="col_heading level0 col3" >Encargos da Dívida (Proxy)</th>
-      <th id="T_a47a2_level0_col4" class="col_heading level0 col4" >Necessidade de Financiamento</th>
-    </tr>
-    <tr>
-      <th class="index_name level0" >exercicio</th>
-      <th class="blank col0" >&nbsp;</th>
-      <th class="blank col1" >&nbsp;</th>
-      <th class="blank col2" >&nbsp;</th>
-      <th class="blank col3" >&nbsp;</th>
-      <th class="blank col4" >&nbsp;</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th id="T_a47a2_level0_row0" class="row_heading level0 row0" >2019</th>
-      <td id="T_a47a2_row0_col0" class="data row0 col0" >185.69</td>
-      <td id="T_a47a2_row0_col1" class="data row0 col1" >183.95</td>
-      <td id="T_a47a2_row0_col2" class="data row0 col2" >1.74</td>
-      <td id="T_a47a2_row0_col3" class="data row0 col3" >151.29</td>
-      <td id="T_a47a2_row0_col4" class="data row0 col4" >149.55</td>
-    </tr>
-    <tr>
-      <th id="T_a47a2_level0_row1" class="row_heading level0 row1" >2020</th>
-      <td id="T_a47a2_row1_col0" class="data row1 col0" >235.90</td>
-      <td id="T_a47a2_row1_col1" class="data row1 col1" >205.11</td>
-      <td id="T_a47a2_row1_col2" class="data row1 col2" >30.79</td>
-      <td id="T_a47a2_row1_col3" class="data row1 col3" >48.95</td>
-      <td id="T_a47a2_row1_col4" class="data row1 col4" >18.16</td>
-    </tr>
-    <tr>
-      <th id="T_a47a2_level0_row2" class="row_heading level0 row2" >2021</th>
-      <td id="T_a47a2_row2_col0" class="data row2 col0" >254.99</td>
-      <td id="T_a47a2_row2_col1" class="data row2 col1" >223.46</td>
-      <td id="T_a47a2_row2_col2" class="data row2 col2" >31.53</td>
-      <td id="T_a47a2_row2_col3" class="data row2 col3" >23.35</td>
-      <td id="T_a47a2_row2_col4" class="data row2 col4" >-8.17</td>
-    </tr>
-    <tr>
-      <th id="T_a47a2_level0_row3" class="row_heading level0 row3" >2022</th>
-      <td id="T_a47a2_row3_col0" class="data row3 col0" >299.92</td>
-      <td id="T_a47a2_row3_col1" class="data row3 col1" >258.61</td>
-      <td id="T_a47a2_row3_col2" class="data row3 col2" >41.30</td>
-      <td id="T_a47a2_row3_col3" class="data row3 col3" >17.25</td>
-      <td id="T_a47a2_row3_col4" class="data row3 col4" >-24.05</td>
-    </tr>
-    <tr>
-      <th id="T_a47a2_level0_row4" class="row_heading level0 row4" >2023</th>
-      <td id="T_a47a2_row4_col0" class="data row4 col0" >310.90</td>
-      <td id="T_a47a2_row4_col1" class="data row4 col1" >299.16</td>
-      <td id="T_a47a2_row4_col2" class="data row4 col2" >11.74</td>
-      <td id="T_a47a2_row4_col3" class="data row4 col3" >61.51</td>
-      <td id="T_a47a2_row4_col4" class="data row4 col4" >49.76</td>
-    </tr>
-    <tr>
-      <th id="T_a47a2_level0_row5" class="row_heading level0 row5" >2024</th>
-      <td id="T_a47a2_row5_col0" class="data row5 col0" >351.67</td>
-      <td id="T_a47a2_row5_col1" class="data row5 col1" >320.63</td>
-      <td id="T_a47a2_row5_col2" class="data row5 col2" >31.04</td>
-      <td id="T_a47a2_row5_col3" class="data row5 col3" >256.87</td>
-      <td id="T_a47a2_row5_col4" class="data row5 col4" >225.83</td>
-    </tr>
-    <tr>
-      <th id="T_a47a2_level0_row6" class="row_heading level0 row6" >2025</th>
-      <td id="T_a47a2_row6_col0" class="data row6 col0" >393.65</td>
-      <td id="T_a47a2_row6_col1" class="data row6 col1" >342.34</td>
-      <td id="T_a47a2_row6_col2" class="data row6 col2" >51.31</td>
-      <td id="T_a47a2_row6_col3" class="data row6 col3" >257.17</td>
-      <td id="T_a47a2_row6_col4" class="data row6 col4" >205.86</td>
-    </tr>
-  </tbody>
-</table>
-
-
-
-
 
 ```python
-# Versão alternativa usando múltiplos componentes da dívida
-componentes_divida = [
-    'Parcelamento e Renegociação de Dívidas',
-    'Empréstimos',
-    'Financiamentos',
-    'Dívida Contratual'
-]
+variacao_dcl = dcl.diff().reindex(resultado_primario.index, fill_value=0)
 
-encargos_completos = rgf[rgf['conta'].str.contains('|'.join(componentes_divida), case=False)]\
-                     .groupby('exercicio')['valor'].sum()
-
-# Se ainda vazio, usar variação da dívida consolidada bruta
-if encargos_completos.empty:
-    divida_bruta = rgf[rgf['conta'].str.contains('DÍVIDA CONSOLIDADA', case=False)]\
-                  .groupby('exercicio')['valor'].sum()
-    encargos_completos = divida_bruta.diff().fillna(0)
-
-# Calcular com os melhores dados disponíveis
-necessidade_melhorada = (desp_agg - rec_agg) + encargos_completos.reindex(rec_agg.index, fill_value=0)
-
-# Gráfico comparativo
 fig, ax = plt.subplots(figsize=(12, 6))
-width = 0.35
-x = np.arange(len(necessidade.index))
-
-ax.bar(x - width/2, (desp_agg - rec_agg)/1e6, width, label='Resultado Primário')
-ax.bar(x + width/2, necessidade_melhorada/1e6, width, label='+ Encargos da Dívida (Proxy)')
-
-ax.set_title('Análise da Necessidade de Financiamento (2019-2025)')
-ax.set_ylabel('Valor (R$ mil)')
-ax.set_xlabel('Ano')
-ax.set_xticks(x)
-ax.set_xticklabels(necessidade.index.astype(str))
+x = np.arange(len(resultado_primario))
+ax.bar(x - 0.2, resultado_primario/1e6, 0.4,
+       label='Resultado Primário', color='#0072B2')
+ax.bar(x + 0.2, variacao_dcl/1e6, 0.4,
+       label='Variação da DCL', color='#E69F00')
 ax.axhline(0, color='black', linewidth=0.8)
+ax.set_xticks(x)
+ax.set_xticklabels([str(a) for a in resultado_primario.index])
+ax.set_title('Resultado Primário vs Variação da DCL (R$ milhões)')
+ax.set_ylabel('Valor (R$ milhões)')
+ax.set_xlabel('Ano')
 ax.legend()
-ax.grid(True, axis='y')
-
+ax.grid(True, axis='y', linestyle='--', alpha=0.6)
 plt.tight_layout()
 plt.show()
 ```
@@ -1548,113 +1982,305 @@ plt.show()
 
 ### Relatório Consolidado
 
+* Seção 2.2.1 (Objetivos gerais): a análise deve apurar metas, comparar entes e calcular capacidade de pagamento. O resumo deve refletir esses três eixos.
+
+* Seção 2.2.6.2: DC e DCL são conceitos distintos; não se somam.
+
+* Seção 2.2.2.1.2: a base é RCL, não receita total.
+
 
 ```python
-# Criar tabela resumo com principais indicadores
-resumo = pd.DataFrame({
-    'Receita Total (R$)': rec_agg,
-    'Despesa Total (R$)': desp_agg,
-    'Resultado Primário (R$)': rec_agg - desp_agg,
-    'Dívida Total (R$)': divida_total,
-    'Despesa Pessoal/RCL (%)': relacao,
-    'Liquidez Corrente': liquidez,
-    'Dívida/Receita (%)': relacao_divida
-})
+anos_resumo = sorted(set(rec_agg.index) | set(desp_agg.index) |
+                     set(resultado_primario.index) | set(dcl.index) |
+                     set(rcl.index) | set(liquidez.index))
 
-print("\nRESUMO FISCAL (2019-2025):")
-print(resumo.to_markdown(floatfmt=",.2f"))
+resumo = pd.DataFrame(index=anos_resumo)
+resumo['Receita Total (R$ mi)'] = (rec_agg.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['Despesa Total (R$ mi)'] = (desp_agg.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['Resultado Primário (R$ mi)'] = (resultado_primario.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['DC (R$ mi)'] = (dc_bruta.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['DCL (R$ mi)'] = (dcl.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['DTP/RCL (%)'] = (relacao.reindex(anos_resumo).round(2))
+resumo['Liquidez Corrente'] = (liquidez.reindex(anos_resumo).round(2))
+resumo['DC/RCL (%)'] = (dc_rcl.reindex(anos_resumo).round(2))
+resumo['DCL/RCL (%)'] = (dcl_rcl.reindex(anos_resumo).round(2))
 
-# Salvar gráficos em arquivos
-plt.savefig('analise_fiscal.png', dpi=300, bbox_inches='tight')
+print("\nRESUMO FISCAL (Manual de Análise Fiscal 2026):")
+display(resumo)
+
+# Salvar CSV
+resumo.to_csv('resumo_fiscal.csv', sep=';', encoding='utf-8-sig')
 ```
 
     
-    RESUMO FISCAL (2019-2025):
-    |   exercicio |   Receita Total (R$) |   Despesa Total (R$) |   Resultado Primário (R$) |   Dívida Total (R$) |   Despesa Pessoal/RCL (%) |   Liquidez Corrente |   Dívida/Receita (%) |
-    |------------:|---------------------:|---------------------:|--------------------------:|--------------------:|--------------------------:|--------------------:|---------------------:|
-    |        2019 |       185,690,805.34 |       183,946,248.45 |              1,744,556.89 |          448,434.88 |                     46.20 |                1.40 |                 0.24 |
-    |        2020 |       235,898,556.05 |       205,106,507.16 |             30,792,048.89 |        1,135,995.08 |                     41.43 |                2.77 |                 0.48 |
-    |        2021 |       254,986,264.78 |       223,460,864.25 |             31,525,400.53 |          415,980.10 |                     40.32 |                2.92 |                 0.16 |
-    |        2022 |       299,916,009.48 |       258,613,886.61 |             41,302,122.87 |        2,177,141.05 |                     49.20 |                9.70 |                 0.73 |
-    |        2023 |       310,903,033.74 |       299,159,606.50 |             11,743,427.24 |          865,600.92 |                     46.32 |                3.75 |                 0.28 |
-    |        2024 |       351,665,957.65 |       320,628,805.07 |             31,037,152.58 |              nan    |                     39.98 |                4.42 |               nan    |
-    |        2025 |       393,653,068.13 |       342,340,887.83 |             51,312,180.30 |        8,361,965.25 |                     35.33 |                3.27 |                 2.12 |
+    RESUMO FISCAL (Manual de Análise Fiscal 2026):
 
 
 
-    <Figure size 1200x600 with 0 Axes>
+<div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Receita Total (R$ mi)</th>
+      <th>Despesa Total (R$ mi)</th>
+      <th>Resultado Primário (R$ mi)</th>
+      <th>DC (R$ mi)</th>
+      <th>DCL (R$ mi)</th>
+      <th>DTP/RCL (%)</th>
+      <th>Liquidez Corrente</th>
+      <th>DC/RCL (%)</th>
+      <th>DCL/RCL (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2019</th>
+      <td>185.69</td>
+      <td>212.08</td>
+      <td>-9.19</td>
+      <td>14.59</td>
+      <td>7.45</td>
+      <td>46.20</td>
+      <td>2.51</td>
+      <td>8.28</td>
+      <td>4.23</td>
+    </tr>
+    <tr>
+      <th>2020</th>
+      <td>235.90</td>
+      <td>213.63</td>
+      <td>26.04</td>
+      <td>12.65</td>
+      <td>2.73</td>
+      <td>41.43</td>
+      <td>3.62</td>
+      <td>5.56</td>
+      <td>1.20</td>
+    </tr>
+    <tr>
+      <th>2021</th>
+      <td>254.99</td>
+      <td>248.37</td>
+      <td>9.56</td>
+      <td>9.37</td>
+      <td>-14.41</td>
+      <td>40.32</td>
+      <td>3.77</td>
+      <td>3.77</td>
+      <td>-5.80</td>
+    </tr>
+    <tr>
+      <th>2022</th>
+      <td>299.92</td>
+      <td>290.54</td>
+      <td>11.14</td>
+      <td>4.81</td>
+      <td>-16.49</td>
+      <td>49.20</td>
+      <td>13.17</td>
+      <td>1.72</td>
+      <td>-5.91</td>
+    </tr>
+    <tr>
+      <th>2023</th>
+      <td>310.90</td>
+      <td>325.91</td>
+      <td>-12.99</td>
+      <td>48.24</td>
+      <td>66.10</td>
+      <td>46.32</td>
+      <td>3.75</td>
+      <td>16.69</td>
+      <td>22.86</td>
+    </tr>
+    <tr>
+      <th>2024</th>
+      <td>351.67</td>
+      <td>343.71</td>
+      <td>15.68</td>
+      <td>32.18</td>
+      <td>52.59</td>
+      <td>39.98</td>
+      <td>4.16</td>
+      <td>9.72</td>
+      <td>15.88</td>
+    </tr>
+    <tr>
+      <th>2025</th>
+      <td>393.65</td>
+      <td>359.57</td>
+      <td>43.80</td>
+      <td>34.62</td>
+      <td>1.28</td>
+      <td>35.33</td>
+      <td>3.27</td>
+      <td>9.46</td>
+      <td>0.35</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 
 ### Restos a pagar
 
+* Seção 2.2.6.2: RAP é dedução da DCL; o Manual distingue processados (já liquidados) de não processados (empenhados). Somar os dois sem separar distorce a análise.
+
+* Seção 2.1.1: a fonte é o Siconfi; usar contains('Anexo 02') e fullmatch nos rótulos evita misturar anexos.
+
+* abs(): RAP é passivo; reportar em módulo é o correto para visualização de estoque.
+
 
 ```python
-# 1. Filtrar Restos a Pagar no RGF
-restos_pagar = rgf[rgf['conta'].str.contains('RESTO[S]? A PAGAR', case=False, regex=True)]
+#  Base do Anexo 02
+base02 = rgf[
+    rgf['anexo'].astype(str).str.contains('Anexo 02', case=False, na=False)
+].copy()
 
-# 2. Agrupar por ano e tipo (se houver categorias)
-if not restos_pagar.empty:
-    # Verificar se temos categorias de Restos a Pagar
-    categorias_rp = restos_pagar['conta'].unique()
-    print("Categorias encontradas de Restos a Pagar:", categorias_rp)
-    
-    # Agregar valores
-    rp_evolucao = restos_pagar.groupby(['exercicio', 'conta'])['valor'].sum().unstack()
-    
-    # 3. Plotar gráfico de evolução
-    plt.figure(figsize=(14, 7))
-    
-    # Gráfico de barras empilhadas
-    if len(rp_evolucao.columns) > 1:
-        rp_evolucao.plot(kind='bar', stacked=True, width=0.8, ax=plt.gca())
-        plt.title('Evolução dos Restos a Pagar por Modalidade (2019-2025)', pad=20)
-    else:
-        rp_evolucao.plot(kind='bar', width=0.6, color='coral', ax=plt.gca())
-        plt.title('Evolução dos Restos a Pagar (2019-2025)', pad=20)
-    
-    plt.ylabel('Valor (R$)')
-    plt.xlabel('Ano')
-    plt.gca().yaxis.set_major_formatter(formatter)
-    plt.xticks(rotation=45)
-    
-    # Adicionar rótulos de valor
-    for p in plt.gca().patches:
-        width, height = p.get_width(), p.get_height()
-        if height > 0:
-            x, y = p.get_xy()
-            plt.gca().annotate(f'{height/1e6:.1f}M', 
-                             (x + width/2, y + height/2), 
-                             ha='center', va='center',
-                             fontsize=8)
-    
-    plt.grid(axis='y', linestyle='--', alpha=0.7)
-    plt.legend(title='Modalidade', bbox_to_anchor=(1.05, 1))
-    plt.tight_layout()
-    plt.show()
-    
-    # 4. Gráfico de linha complementar
-    plt.figure(figsize=(14, 7))
-    for col in rp_evolucao.columns:
-        plt.plot(rp_evolucao.index.astype(str), rp_evolucao[col]/1e6, 
-                marker='o', label=col, linewidth=2.5)
-    
-    plt.title('Evolução Anual dos Restos a Pagar (2019-2025)')
-    plt.ylabel('Valor (R$ milhões)')
-    plt.xlabel('Ano')
-    plt.grid(True)
-    plt.legend(title='Modalidade')
-    plt.tight_layout()
-    plt.show()
-    
-else:
-    print("Não foram encontrados dados de Restos a Pagar nos relatórios.")
-    print("Contas disponíveis no RGF:")
-    print(rgf['conta'].unique())
+# Diagnóstico: inspecionar contas de RAP
+print("Contas com 'Restos a Pagar' no Anexo 02:")
+contas_rap = [c for c in base02['conta'].dropna().unique()
+              if 'RESTO' in str(c).upper()]
+print(contas_rap)
+print("\nColunas disponíveis no Anexo 02:")
+print(base02['coluna'].dropna().unique())
+
+# Filtro tolerante: coluna de fechamento (3º Quadrimestre) ou saldo do exercício corrente ---
+# Este ente usa 'Até o 3º Quadrimestre'; outros podem usar 'Saldo do exercício corrente'.
+rap_estoque = base02[
+    (base02['periodo'] == 3) &
+    (base02['coluna'].astype(str).str.contains(
+        r'Até o 3º Quadrimestre|Saldo do exerc[ií]cio corrente|SALDO DO EXERC[IÍ]CIO CORRENTE',
+        case=False, na=False)) &
+    (base02['conta'].astype(str).str.contains(r'Restos a Pagar', case=False, na=False))
+].copy()
+
+# Fallback: se vazio, tentar qualquer coluna de saldo do exercício
+if rap_estoque.empty:
+    print("\nFallback: tentando qualquer coluna do Anexo 02...")
+    rap_estoque = base02[
+        (base02['periodo'] == 3) &
+        (base02['conta'].astype(str).str.contains(r'Restos a Pagar', case=False, na=False))
+    ].copy()
+
+if rap_estoque.empty:
+    raise ValueError(
+        "Nenhuma linha de 'Restos a Pagar' no RGF Anexo 02. "
+        "Verifique as contas impressas acima."
+    )
+
+# Distinguir Processados vs Não Processados
+# O rótulo pode ser '(-) Restos a Pagar Processados' ou 'Restos a Pagar Não Processados'.
+def classificar_rap(conta):
+    c = str(conta).lower()
+    if 'não processados' in c or 'nao processados' in c:
+        return 'Não Processados'
+    if 'processados' in c:
+        return 'Processados'
+    return 'Restos a Pagar (total)'
+
+rap_estoque['tipo'] = rap_estoque['conta'].apply(classificar_rap)
+
+# Pivot + módulo (RAP é passivo)
+rap_evolucao = (
+    rap_estoque
+    .pivot_table(index='exercicio', columns='tipo', values='valor', aggfunc='max')
+    .fillna(0)
+    .abs()
+)
+
+# Alinhar anos
+todos_anos = sorted(rgf['exercicio'].dropna().unique())
+rap_evolucao = rap_evolucao.reindex(todos_anos, fill_value=0)
+
+# Verificação final
+if rap_evolucao.empty or rap_evolucao.select_dtypes(include='number').shape[1] == 0:
+    raise ValueError("rap_evolucao sem dados numéricos. Inspecione 'rap_estoque' acima.")
+
+print("\nRAP agregado (R$):")
+print(rap_evolucao)
+
+# Formatter
+def format_brl(x, pos=None):
+    if abs(x) >= 1e6:
+        return f'R${x/1e6:,.1f}M'
+    elif abs(x) >= 1e3:
+        return f'R${x/1e3:,.0f}K'
+    return f'R${x:,.0f}'
+
+formatter_fino = FuncFormatter(format_brl)
+
+# Gráfico
+fig, ax = plt.subplots(figsize=(14, 7))
+rap_evolucao.plot(kind='bar', stacked=True, ax=ax, width=0.75)
+
+# Rotular segmentos
+for container in ax.containers:
+    for rect in container:
+        h = rect.get_height()
+        if h > 0:
+            ax.annotate(
+                format_brl(h),
+                (rect.get_x() + rect.get_width()/2, rect.get_y() + h/2),
+                ha='center', va='center',
+                fontsize=8, color='white', fontweight='bold'
+            )
+
+# Rotular total no topo
+totais = rap_evolucao.sum(axis=1)
+for i, (ano, total) in enumerate(totais.items()):
+    if total > 0:
+        ax.annotate(
+            f'Total: {format_brl(total)}',
+            (i, total),
+            ha='center', va='bottom',
+            fontsize=9, fontweight='bold', color='black'
+        )
+
+ax.set_title('Restos a Pagar — estoque no RGF Anexo 02 (R$)')
+ax.set_ylabel('Valor (R$)')
+ax.set_xlabel('Ano')
+ax.yaxis.set_major_formatter(formatter_fino)
+ax.set_xticklabels([str(a) for a in rap_evolucao.index], rotation=45)
+ax.legend(title='Tipo', bbox_to_anchor=(1.02, 1), loc='upper left')
+ax.grid(True, axis='y', linestyle='--', alpha=0.6)
+plt.tight_layout()
+plt.show()
 ```
 
-    Categorias encontradas de Restos a Pagar: <ArrowStringArray>
+    Contas com 'Restos a Pagar' no Anexo 02:
     ['(-) Restos a Pagar Processados']
-    Length: 1, dtype: str
+    
+    Colunas disponíveis no Anexo 02:
+    <StringArray>
+    ['SALDO DO EXERCÍCIO ANTERIOR',       'Até o 1º Quadrimestre',
+           'Até o 2º Quadrimestre',       'Até o 3º Quadrimestre']
+    Length: 4, dtype: str
+    
+    RAP agregado (R$):
+    tipo        Processados
+    exercicio              
+    2019       2,487,120.41
+    2020         789,527.73
+    2021       2,391,407.83
+    2022       4,823,397.79
+    2023      21,966,618.44
+    2024      26,475,920.23
+    2025      14,358,072.88
 
 
 
@@ -1663,23 +2289,14 @@ else:
     
 
 
-
-    
-![png](output_49_2.png)
-    
-
-
 **Fontes:**
 
 https://siconfi.tesouro.gov.br/siconfi/pages/public/conteudo/conteudo.jsf?id=55303
-
 https://www.tesourotransparente.gov.br/temas/contabilidade-e-custos/relatorios-contabeis-e-fiscais-de-estados-df-e-municipios
-
 https://github.com/tchiluanda/rsiconfi
-
 https://gist.github.com/fernandobarbalho/61778bc58ad44735f116de94973c165b
-
 https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/Cartilha_do_Finbra_2023.pdf
+https://www.tesourotransparente.gov.br/publicacoes/manual-de-analise-fiscal-de-estados-e-municipios/2026/114?ano_selecionado=2026
 
 
 ```python
