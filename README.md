@@ -684,8 +684,6 @@ dca
 
 Analisamos o município de Três Corações/MG, com base no Manual de Análise Fiscal 2026.
 
-O Manual (seção 2.1) exige que os dados sejam apurados conforme MCASP/MDF; a integridade numérica é pré-requisito.
-
 
 ```python
 import pandas as pd
@@ -841,8 +839,6 @@ display(widgets.VBox([
   ![](balanco.png)
 
 ### Evolução de Receitas e Despesas
-
-O Manual (seção 2.2.2 e 2.2.3) define que receitas e despesas orçamentárias seguem MCASP/MDF; a despesa orçamentária é a empenhada, não a paga.
 
 
 ```python
@@ -1072,7 +1068,6 @@ plt.show()
 
 ### Precatórios
 
-O Manual (seção 2.2.6.2) trata precatórios como componente do passivo (dívida).
 
 
 ```python
@@ -1167,8 +1162,6 @@ plt.show()
 
 
 ### Restos a Pagar Processados
-
-Conforme Manual (seção 2.2.6.2), RAP processados são dedução para fins de DCL; plotar como valor positivo (módulo) evita confusão visual e reflete a natureza de dedução.
 
 
 ```python
@@ -1298,7 +1291,6 @@ plt.show()
 
 ### Despesa de Pessoal vs Receita Corrente Líquida
 
-O Manual (seção 2.2.2.1.2 "Deduções da RCL") e a LRF (art. 19-20) definem que a RCL é base para o limite de DTP. O RGF Anexo 06 já traz a coluna % (a/b) calculada; recalcular com filtros genéricos introduz erro. O limite de 54% é para o Poder Executivo municipal; para o Legislativo é 6%, e para Estados 60%/3%. 
 
 
 ```python
@@ -1404,7 +1396,6 @@ plt.show()
 
 ### Liquidez e Capacidade de Pagamento
 
-O Manual (seção 2.2.4.1 "Disponibilidade de Caixa") e o MCASP definem o plano de contas; usar cod_conta evita capturar subcontas ou descrições que contenham o termo.
 
 
 ```python
@@ -1442,7 +1433,6 @@ plt.show()
 
 ### Composição das Receitas
 
-O Manual (seção 2.2.2.1) e o MDF definem as categorias econômicas de receita.
 
 
 ```python
@@ -1498,7 +1488,6 @@ plt.show()
 
 ### Distribuição das Despesas por Função
 
-No Anexo 02, a coluna de despesa por função é a empenhada. O Manual (seção 2.2.3, conceitos MCASP/MDF) estabelece que a despesa orçamentária é a empenhada; usar "liquidada" ou "paga" distorce a análise funcional.
 
 
 ```python
@@ -1592,8 +1581,6 @@ plt.show()
 
 ### Investimentos Realizados
 
-Seção 2.2.3 (Despesas): a despesa orçamentária segue MCASP; Investimentos é o grupo 4 da natureza da despesa. O Manual distingue despesa de capital (grupos 4, 5, 6) de despesa corrente (grupos 1, 2, 3).
-
 
 ```python
 investimentos = rreo[
@@ -1635,12 +1622,6 @@ plt.show()
 ## Sustentabilidade Fiscal
 
 ### Indicadores de Endividamento
-
-* Seção 2.2.6.2 (Análise da Dívida Consolidada): o Manual define DC e DCL como conceitos distintos; a RCL é a base de comparação.
-
-* Seção 2.2.2.1.2 (Deduções da RCL): a RCL é apurada conforme MDF, não é a receita total.
-
-* Resolução do Senado nº 40/2001: limite de 120% da RCL para DC. Usar RCL (não receita total) é obrigatório.
 
 
 ```python
@@ -1820,10 +1801,6 @@ plt.show()
 
 ### Capacidade de Financiamento
 
-* Seção 2.2.2.1.4 (Receita Primária) e 2.2.3 (Despesas): o resultado primário é acima da linha, excluindo juros, encargos, amortizações e, a partir de 2024, o impacto do RPPS (MDF 14ª ed., p. 264).
-
-* O Manual define Necessidade de Financiamento (seção 2.2.3) como déficit primário + amortização + juros.
-
 
 ```python
 rec_financeiras = rreo[
@@ -1918,12 +1895,6 @@ plt.show()
 
 
 ### Relatório Consolidado
-
-* Seção 2.2.1 (Objetivos gerais): a análise deve apurar metas, comparar entes e calcular capacidade de pagamento. O resumo deve refletir esses três eixos.
-
-* Seção 2.2.6.2: DC e DCL são conceitos distintos; não se somam.
-
-* Seção 2.2.2.1.2: a base é RCL, não receita total.
 
 
 ```python
@@ -2061,12 +2032,6 @@ resumo.to_csv('resumo_fiscal.csv', sep=';', encoding='utf-8-sig')
 
 
 ### Restos a pagar
-
-* Seção 2.2.6.2: RAP é dedução da DCL; o Manual distingue processados (já liquidados) de não processados (empenhados). Somar os dois sem separar distorce a análise.
-
-* Seção 2.1.1: a fonte é o Siconfi; usar contains('Anexo 02') e fullmatch nos rótulos evita misturar anexos.
-
-* abs(): RAP é passivo; reportar em módulo é o correto para visualização de estoque.
 
 
 ```python
@@ -2224,6 +2189,3 @@ https://github.com/aspeddro/siconfipy
 https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/Cartilha_do_Finbra_2023.pdf
 
 https://www.tesourotransparente.gov.br/publicacoes/manual-de-analise-fiscal-de-estados-e-municipios/2026/114?ano_selecionado=2026
-
-
-
