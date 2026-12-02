@@ -861,7 +861,7 @@ display(widgets.VBox([
 ```
 
 
-  [](balanco.png)
+  ![](balanco.png)
 
 ### Evolução de Receitas e Despesas
 
