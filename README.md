@@ -682,7 +682,7 @@ dca
 
 ### Primeiro, estruturamos a análise
 
-Analisamos o município de Três Corações/MG, com base no Manual de Análise Fiscal 2026.
+Avaliamos o município de Três Corações/MG, com base no Manual de Análise Fiscal 2026.
 
 
 ```python
