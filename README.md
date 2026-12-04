@@ -1,4 +1,4 @@
-f## Análise da situação fiscal de entes públicos
+## Análise da situação fiscal de entes públicos
 
 Utilizamos a biblioteca [*siconfipy*](https://github.com/aspeddro/siconfipy/), desenvolvida por [Pedro Castro](https://github.com/aspeddro), para extrair dados brutos oriundos do *Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro* – **Siconfi**.
 
