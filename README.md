@@ -1898,143 +1898,6 @@ plt.show()
     
 
 
-### Relatório Consolidado
-
-
-```python
-anos_resumo = sorted(set(rec_agg.index) | set(desp_agg.index) |
-                     set(resultado_primario.index) | set(dcl.index) |
-                     set(rcl.index) | set(liquidez.index))
-
-resumo = pd.DataFrame(index=anos_resumo)
-resumo['Receita Total (R$ mi)'] = (rec_agg.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
-resumo['Despesa Total (R$ mi)'] = (desp_agg.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
-resumo['Resultado Primário (R$ mi)'] = (resultado_primario.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
-resumo['DC (R$ mi)'] = (dc_bruta.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
-resumo['DCL (R$ mi)'] = (dcl.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
-resumo['DTP/RCL (%)'] = (relacao.reindex(anos_resumo).round(2))
-resumo['Liquidez Corrente'] = (liquidez.reindex(anos_resumo).round(2))
-resumo['DC/RCL (%)'] = (dc_rcl.reindex(anos_resumo).round(2))
-resumo['DCL/RCL (%)'] = (dcl_rcl.reindex(anos_resumo).round(2))
-
-print("\nRESUMO FISCAL (Manual de Análise Fiscal 2026):")
-display(resumo)
-
-# Salvar CSV
-resumo.to_csv('resumo_fiscal.csv', sep=';', encoding='utf-8-sig')
-```
-
-    
-    RESUMO FISCAL (Manual de Análise Fiscal 2026):
-
-
-
-<div>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Receita Total (R$ mi)</th>
-      <th>Despesa Total (R$ mi)</th>
-      <th>Resultado Primário (R$ mi)</th>
-      <th>DC (R$ mi)</th>
-      <th>DCL (R$ mi)</th>
-      <th>DTP/RCL (%)</th>
-      <th>Liquidez Corrente</th>
-      <th>DC/RCL (%)</th>
-      <th>DCL/RCL (%)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>2019</th>
-      <td>185.69</td>
-      <td>212.08</td>
-      <td>-9.19</td>
-      <td>14.59</td>
-      <td>7.45</td>
-      <td>46.20</td>
-      <td>2.51</td>
-      <td>8.28</td>
-      <td>4.23</td>
-    </tr>
-    <tr>
-      <th>2020</th>
-      <td>235.90</td>
-      <td>213.63</td>
-      <td>26.04</td>
-      <td>12.65</td>
-      <td>2.73</td>
-      <td>41.43</td>
-      <td>3.62</td>
-      <td>5.56</td>
-      <td>1.20</td>
-    </tr>
-    <tr>
-      <th>2021</th>
-      <td>254.99</td>
-      <td>248.37</td>
-      <td>9.56</td>
-      <td>9.37</td>
-      <td>-14.41</td>
-      <td>40.32</td>
-      <td>3.77</td>
-      <td>3.77</td>
-      <td>-5.80</td>
-    </tr>
-    <tr>
-      <th>2022</th>
-      <td>299.92</td>
-      <td>290.54</td>
-      <td>11.14</td>
-      <td>4.81</td>
-      <td>-16.49</td>
-      <td>49.20</td>
-      <td>13.17</td>
-      <td>1.72</td>
-      <td>-5.91</td>
-    </tr>
-    <tr>
-      <th>2023</th>
-      <td>310.90</td>
-      <td>325.91</td>
-      <td>-12.99</td>
-      <td>48.24</td>
-      <td>66.10</td>
-      <td>46.32</td>
-      <td>3.75</td>
-      <td>16.69</td>
-      <td>22.86</td>
-    </tr>
-    <tr>
-      <th>2024</th>
-      <td>351.67</td>
-      <td>343.71</td>
-      <td>15.68</td>
-      <td>32.18</td>
-      <td>52.59</td>
-      <td>39.98</td>
-      <td>4.16</td>
-      <td>9.72</td>
-      <td>15.88</td>
-    </tr>
-    <tr>
-      <th>2025</th>
-      <td>393.65</td>
-      <td>359.57</td>
-      <td>43.80</td>
-      <td>34.62</td>
-      <td>1.28</td>
-      <td>35.33</td>
-      <td>3.27</td>
-      <td>9.46</td>
-      <td>0.35</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-
 ### Restos a pagar
 
 
@@ -2180,6 +2043,143 @@ plt.show()
     
 ![png](output_49_1.png)
     
+### Relatório Consolidado
+
+
+```python
+anos_resumo = sorted(set(rec_agg.index) | set(desp_agg.index) |
+                     set(resultado_primario.index) | set(dcl.index) |
+                     set(rcl.index) | set(liquidez.index))
+
+resumo = pd.DataFrame(index=anos_resumo)
+resumo['Receita Total (R$ mi)'] = (rec_agg.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['Despesa Total (R$ mi)'] = (desp_agg.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['Resultado Primário (R$ mi)'] = (resultado_primario.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['DC (R$ mi)'] = (dc_bruta.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['DCL (R$ mi)'] = (dcl.reindex(anos_resumo, fill_value=0) / 1e6).round(2)
+resumo['DTP/RCL (%)'] = (relacao.reindex(anos_resumo).round(2))
+resumo['Liquidez Corrente'] = (liquidez.reindex(anos_resumo).round(2))
+resumo['DC/RCL (%)'] = (dc_rcl.reindex(anos_resumo).round(2))
+resumo['DCL/RCL (%)'] = (dcl_rcl.reindex(anos_resumo).round(2))
+
+print("\nRESUMO FISCAL (Manual de Análise Fiscal 2026):")
+display(resumo)
+
+# Salvar CSV
+resumo.to_csv('resumo_fiscal.csv', sep=';', encoding='utf-8-sig')
+```
+
+    
+    RESUMO FISCAL (Manual de Análise Fiscal 2026):
+
+
+
+<div>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Receita Total (R$ mi)</th>
+      <th>Despesa Total (R$ mi)</th>
+      <th>Resultado Primário (R$ mi)</th>
+      <th>DC (R$ mi)</th>
+      <th>DCL (R$ mi)</th>
+      <th>DTP/RCL (%)</th>
+      <th>Liquidez Corrente</th>
+      <th>DC/RCL (%)</th>
+      <th>DCL/RCL (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2019</th>
+      <td>185.69</td>
+      <td>212.08</td>
+      <td>-9.19</td>
+      <td>14.59</td>
+      <td>7.45</td>
+      <td>46.20</td>
+      <td>2.51</td>
+      <td>8.28</td>
+      <td>4.23</td>
+    </tr>
+    <tr>
+      <th>2020</th>
+      <td>235.90</td>
+      <td>213.63</td>
+      <td>26.04</td>
+      <td>12.65</td>
+      <td>2.73</td>
+      <td>41.43</td>
+      <td>3.62</td>
+      <td>5.56</td>
+      <td>1.20</td>
+    </tr>
+    <tr>
+      <th>2021</th>
+      <td>254.99</td>
+      <td>248.37</td>
+      <td>9.56</td>
+      <td>9.37</td>
+      <td>-14.41</td>
+      <td>40.32</td>
+      <td>3.77</td>
+      <td>3.77</td>
+      <td>-5.80</td>
+    </tr>
+    <tr>
+      <th>2022</th>
+      <td>299.92</td>
+      <td>290.54</td>
+      <td>11.14</td>
+      <td>4.81</td>
+      <td>-16.49</td>
+      <td>49.20</td>
+      <td>13.17</td>
+      <td>1.72</td>
+      <td>-5.91</td>
+    </tr>
+    <tr>
+      <th>2023</th>
+      <td>310.90</td>
+      <td>325.91</td>
+      <td>-12.99</td>
+      <td>48.24</td>
+      <td>66.10</td>
+      <td>46.32</td>
+      <td>3.75</td>
+      <td>16.69</td>
+      <td>22.86</td>
+    </tr>
+    <tr>
+      <th>2024</th>
+      <td>351.67</td>
+      <td>343.71</td>
+      <td>15.68</td>
+      <td>32.18</td>
+      <td>52.59</td>
+      <td>39.98</td>
+      <td>4.16</td>
+      <td>9.72</td>
+      <td>15.88</td>
+    </tr>
+    <tr>
+      <th>2025</th>
+      <td>393.65</td>
+      <td>359.57</td>
+      <td>43.80</td>
+      <td>34.62</td>
+      <td>1.28</td>
+      <td>35.33</td>
+      <td>3.27</td>
+      <td>9.46</td>
+      <td>0.35</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+
 
 
 **Fontes:**
