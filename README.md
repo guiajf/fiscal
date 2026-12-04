@@ -1,4 +1,4 @@
-## Análise da situação fiscal de entes públicos
+f## Análise da situação fiscal de entes públicos
 
 Utilizamos a biblioteca [*siconfipy*](https://github.com/aspeddro/siconfipy/), desenvolvida por [Pedro Castro](https://github.com/aspeddro), para extrair dados brutos oriundos do *Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro* – **Siconfi**.
 
@@ -1840,18 +1840,22 @@ resultado_primario = resultado_primario.reindex(anos, fill_value=0)
 necessidade = necessidade.reindex(anos, fill_value=0)
 
 fig, ax = plt.subplots(figsize=(12, 6))
+cor_resultado = '#009E73' # Verde
+cor_necessidade = '#0072B2' # Azul
 x = np.arange(len(anos))
 width = 0.35
-ax.bar(x - width/2, resultado_primario/1e6, width,
-       label='Resultado Primário (acima da linha)',
-       color=['#009E73' if v >= 0 else '#D55E00' for v in resultado_primario.values])
-ax.bar(x + width/2, necessidade/1e6, width,
-       label='Necessidade de Financiamento',
-       color=['#D55E00' if v > 0 else '#E69F00' for v in necessidade.values])
+ax.bar(x - width/2, resultado_primario/1e6, width, 
+       label='Resultado Primário (acima da linha)', 
+       color=cor_resultado, edgecolor='black')
+
+ax.bar(x + width/2, necessidade/1e6, width, 
+       label='Necessidade de Financiamento (abaixo da linha)', 
+       color=cor_necessidade, edgecolor='black')
+
 ax.axhline(0, color='black', linewidth=0.8)
 ax.set_xticks(x)
 ax.set_xticklabels([str(a) for a in anos])
-ax.set_title('Resultado Primário e Necessidade de Financiamento (R$ milhões)')
+ax.set_title('Resultado Primário e Necessidade de Financiamento (Fluxo anual)')
 ax.set_ylabel('Valor (R$ milhões)')
 ax.set_xlabel('Ano')
 ax.legend()
@@ -1873,13 +1877,13 @@ variacao_dcl = dcl.diff().reindex(resultado_primario.index, fill_value=0)
 fig, ax = plt.subplots(figsize=(12, 6))
 x = np.arange(len(resultado_primario))
 ax.bar(x - 0.2, resultado_primario/1e6, 0.4,
-       label='Resultado Primário', color='#0072B2')
+       label='Resultado Primário (Fluxo do ano)', color=cor_resultado)
 ax.bar(x + 0.2, variacao_dcl/1e6, 0.4,
-       label='Variação da DCL', color='#E69F00')
+       label='Variação da DCL (Estoque da Dívida)', color=cor_necessidade)
 ax.axhline(0, color='black', linewidth=0.8)
 ax.set_xticks(x)
 ax.set_xticklabels([str(a) for a in resultado_primario.index])
-ax.set_title('Resultado Primário vs Variação da DCL (R$ milhões)')
+ax.set_title('Resultado Primário (Fluxo) vs Variação da Dívida Líquida (Estoque)')
 ax.set_ylabel('Valor (R$ milhões)')
 ax.set_xlabel('Ano')
 ax.legend()
