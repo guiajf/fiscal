@@ -1868,7 +1868,7 @@ plt.show()
     
 ![png](output_43_0.png)
     
-
+A necessidade de Financiamento mostra quanto o município precisou captar (ou quanto sobrou) no ano para fechar as contas, considerando o resultado primário e os encargos da dívida.
 
 
 ```python
@@ -1892,10 +1892,10 @@ plt.tight_layout()
 plt.show()
 ```
 
-
     
 ![png](output_44_0.png)
     
+A Variação da DCL mostra como o estoque da dívida líquida se comportou de um ano para o outro. Uma variação positiva indica aumento do endividamento líquido, uma variação negativa indica redução.
 
 
 ### Restos a pagar
