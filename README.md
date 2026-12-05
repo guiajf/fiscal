@@ -732,10 +732,8 @@ balanco_pivot = balanco.pivot_table(index='exercicio', columns='conta', values='
 
 # Definir contas padrão para seleção automática
 contas_padrao = [
-    '1.0.0.0.0.00.00 - Ativo',
     '1.1.0.0.0.00.00 - Ativo Circulante',
     '1.2.0.0.0.00.00 - Ativo não Circulante',
-    '2.0.0.0.0.00.00 - Passivo e Patrimônio Liquido',
     '2.1.0.0.0.00.00 - Passivo Circulante',
     '2.2.0.0.0.00.00 - Passivo Não-Circulante',
     '2.3.0.0.0.00.00 - Patrimônio Liquido'
