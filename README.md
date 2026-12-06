@@ -56,7 +56,7 @@ for nome, config in extracoes.items():
 ```
 
 
-### Primeiro, estruturamos a análise
+### Estruturamos a análise
 
 Avaliamos o município de Três Corações/MG, com base no Manual de Análise Fiscal 2026.
 
