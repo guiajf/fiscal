@@ -13,12 +13,14 @@ Um relatório que apresenta a execução orçamentária do ente, contendo inform
 **Declaração de Contas Anuais (DCA):**
 Um conjunto de tabelas de dados patrimoniais e orçamentários que deve ser preenchido e enviado ao Siconfi pelos entes da federação. Os dados da DCA são utilizados para a consolidação das contas públicas pela Secretaria do Tesouro Nacional. 
 
+### Carregamos as bibliotecas
 
 ```python
 import siconfipy
 from siconfipy import get_fiscal, get_budget, br_cods, get_annual_acc
 ```
 
+### Importamos os dados
 
 ```python
 # --- Configurações comuns ---
