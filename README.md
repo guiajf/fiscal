@@ -216,10 +216,6 @@ display(widgets.VBox([
 
 
 ```python
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
-
 # Receitas ---
 receitas = rreo[
     (rreo['anexo'] == 'RREO-Anexo 01') &
