@@ -1563,3 +1563,7 @@ https://github.com/aspeddro/siconfipy
 https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/Cartilha_do_Finbra_2023.pdf
 
 https://www.tesourotransparente.gov.br/publicacoes/manual-de-analise-fiscal-de-estados-e-municipios/2026/114?ano_selecionado=2026
+
+⚠️ **Aviso Legal (Disclaimer):**
+
+*O código, os scripts e as análises apresentados neste artigo e no repositório GitHub têm estritamente fins educacionais e de pesquisa. Portanto, eles não substituem uma auditoria contábil oficial, a consulta aos relatórios fiscais originais do ente ou o julgamento profissional de um contador. O autor não se responsabiliza por decisões ou interpretações feitas com base nestes materiais.*
