@@ -1566,6 +1566,8 @@ https://www.tesourotransparente.gov.br/publicacoes/manual-de-analise-fiscal-de-e
 
 ---
 
+**Considerações finais:**
+
 * **Fonte**: SICONFI/Tesouro Transparente.
 * **Método de extração**: biblioteca *siconfipy*.
 * **Data extração**: dados extraídos em dezembro de 2026.
