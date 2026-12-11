@@ -1568,7 +1568,7 @@ https://www.tesourotransparente.gov.br/publicacoes/manual-de-analise-fiscal-de-e
 
 * **Fonte**: SICONFI/Tesouro Transparente.
 * **Método de extração**: biblioteca *siconfipy*.
-* **Data extração**: dados extraídos em dezembro de 2026
+* **Data extração**: dados extraídos em dezembro de 2026.
 * **Ente**: Município de Três Corações/MG (Código IBGE: 3169307).
 
 
