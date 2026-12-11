@@ -1549,10 +1549,10 @@ resumo.to_csv('resumo_fiscal.csv', sep=';', encoding='utf-8-sig')
 </table>
 </div>
 
+---
 
 
-
-**Fontes:**
+**Referências:**
 
 https://siconfi.tesouro.gov.br/siconfi/pages/public/conteudo/conteudo.jsf?id=55303
 
@@ -1563,6 +1563,16 @@ https://github.com/aspeddro/siconfipy
 https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/Cartilha_do_Finbra_2023.pdf
 
 https://www.tesourotransparente.gov.br/publicacoes/manual-de-analise-fiscal-de-estados-e-municipios/2026/114?ano_selecionado=2026
+
+---
+
+* **Fonte**: SICONFI/Tesouro Transparente.
+* **Método de extração**: biblioteca *siconfipy*.
+* **Data extração**: dados extraídos em dezembro de 2026
+* **Ente**: Município de Três Corações/MG (Código IBGE: 3169307).
+
+
+---
 
 ⚠️ **Aviso Legal (Disclaimer):**
 
